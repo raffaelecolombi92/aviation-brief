@@ -1,7 +1,31 @@
 {
- "generated": "2026-12-06T15:03+00:00",
+ "generated": "2026-12-06T23:50+00:00",
  "sections": {
   "network": [
+   {
+    "headline": "Southwest Airlines Flight Delayed 3 Hours After Forward-Door Maintenance Issue At DCA",
+    "summary": "A Southwest Boeing 737 was delayed at Washington Reagan after a jet bridge became caught in its door, disrupting its next flight to Nashville.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/southwest-airlines-flight-delayed-3-hours-jet-bridge-caught-door-arrival-dca/",
+    "day": "2026-12-06",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_1538785259_cropped.jpg"
+   },
+   {
+    "headline": "Pan Am Flew For 64 Years Before Collapsing Overnight In December 1991",
+    "summary": "Pan Am evokes an extraordinary amount of nostalgia, although its decline was drawn out and cannibalistic resulting in an emaciated airline at the end.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/pan-am-flew-64-years-before-collapsing-overnight-december-1991/",
+    "day": "2026-12-06",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/pan-am-trijet.jpg"
+   },
+   {
+    "headline": "Wizz Air Cancels 21 UK Routes: See Full List Now",
+    "summary": "The cancelations are spread across five bases.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/wizz-air-cuts-21-uk-routes/",
+    "day": "2026-12-06",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/281-wizz-air-airbus-a321-kevin-hackert-_-shutterstock.jpg"
+   },
    {
     "headline": "Why Alaska Airlines Is Betting On The Boeing 787-10 For Its Next 5 Long-Haul Jets",
     "summary": "Alaska is looking to go global, and the 787-10 is seen as the perfect option to make that a reality.",
@@ -937,33 +961,25 @@
     "url": "https://www.aeroroutes.com/eng/261201-cyns27stn",
     "day": "2026-12-01",
     "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "SWISS NS27 Geneva Network Additions",
-    "summary": "Published at 0700PCT / 1400GMT 01DEC26 SWISS during Northern summer 2027 season plans to add 3 routes from Geneva, recently opened for reservations. Planned network overview as follows. Geneva – Brest eff 29MAR27 2…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261201-lxns27gva",
-    "day": "2026-12-01",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "Pegasus Plans Dalaman – Dusseldorf in NS27",
-    "summary": "Published at 0600PCT / 1300GMT 01DEC26 Turkish carrier Pegasus Airlines in Northern summer 2027 season schedules new route to Germany, where the airline plans Dalaman – Dusseldorf seasonal service. From 02JUN27 to…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261201-pcns27dus",
-    "day": "2026-12-01",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "Finnair / Turkish Airlines Expands Codeshare From late-Nov 2026",
-    "summary": "Published at 0500PCT / 1200GMT 01DEC26 Finnair and Turkish Airlines in late-November 2026 expanded codeshare partnership, including Finnair once again displays AY-coded flight numbers to Sharm el Sheikh and Sofia since…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261201-aytkcodeshare",
-    "day": "2026-12-01",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
    }
   ],
   "airports": [
+   {
+    "headline": "Delta Air Lines’ Limited-Time Salt Lake City-Peru Flights Cuts Travel Time From 20 To 9 Hours",
+    "summary": "Delta has resumed its seasonal Salt Lake City–Lima flights, cutting travel time to Peru from 20 to nine hours with a Boeing 767-300ER.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/delta-air-lines-limited-time-salt-lake-city-peru-flights-cuts-travel-time-20-9-hours/",
+    "day": "2026-12-06",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_714737170_cropped.jpg"
+   },
+   {
+    "headline": "How Many Pilots Qantas Needs To Fly Its 17-Hour Boeing 787-9 Flights From Perth To London",
+    "summary": "The route is one of the world's longest nonstop commercial services.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/how-many-pilots-qantas-needs-fly-17-hour-boeing-787-9-flights-perth-london/",
+    "day": "2026-12-06",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796249327972.png"
+   },
    {
     "headline": "We Tracked 16,111 US Departures On Thanksgiving Day: Here's How It Compared To A Normal Thursday",
     "summary": "November 26 was unusually quiet in the skies across the US.",
@@ -1907,25 +1923,49 @@
     "url": "https://simpleflying.com/air-canada-launches-12-new-international-routes/",
     "day": "2026-11-26",
     "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/copy-of-3-air-canada-airbus-a330-peter-bueno-_-shutterstock.jpg"
-   },
-   {
-    "headline": "How Many Items Does The TSA Confiscate At US Airports Every Year?",
-    "summary": "The TSA screened more 2 billion carry-on bags in 2025.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/how-many-items-tsa-confiscate-us-airports-every-year/",
-    "day": "2026-11-26",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795373760401.png"
-   },
-   {
-    "headline": "Heathrow expansion in jeopardy as government fails to make case for third runway",
-    "summary": "A committee of British MPs have said the UK government has failed to make the case for a third… The post Heathrow expansion in jeopardy as government fails to make case for third runway appeared first on AeroTime .",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/heathrow-expansion-uk-government-fails-third-runway",
-    "day": "2026-11-26",
-    "img": "https://www.aerotime.aero/images/2026/08/British-Airways-Heathrow-Airport.jpg"
    }
   ],
   "fleet": [
+   {
+    "headline": "Search For Malaysia Airlines Flight MH370 Resumes Nearly 13 Years After It Vanished",
+    "summary": "Ocean Infinity is set to resume the operation in the Indian Ocean.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/malaysia-airlines-mh370-search-resumes-nearly-13-years-later/",
+    "day": "2026-12-06",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/03/9m-mro_boeing_772_malaysia_-7628566782-_cropped.jpg"
+   },
+   {
+    "headline": "5 Airbus A220 Operators With Cold-Weather Hubs, But Only 2 Fall Under The FAA's Proposed Freezing-Fog Takeoff Rule",
+    "summary": "The FAA's A220 freezing-fog takeoff ban hits Delta, JetBlue, and Breeze, while Air Canada and airBaltic face Canada's version of the rule.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/5-airbus-a220-operators-cold-weather-hubs-2-fall-under-faa-proposed-freezing-fog-takeoff-rule/",
+    "day": "2026-12-06",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796425687090.png"
+   },
+   {
+    "headline": "The Real Reason Why The Boeing 777X Needs 3 Anti-Collision Lights Unlike Most Other Jets That Require 2",
+    "summary": "Boeing Added a Third Anti-Collision Beacon to the 777X, and Its Folding Wingtips Explain Why",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/real-reason-boeing-777x-3-anti-collision-lights-unlike-other-jets-require-2/",
+    "day": "2026-12-06",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796218703946.jpg"
+   },
+   {
+    "headline": "Have Your Say: Help Shape The Simple Flying Flight Tracker",
+    "summary": "How do you use flight trackers? Share your views in our five-question poll and help shape what we build and share next.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/simple-flying-flight-tracker-poll/",
+    "day": "2026-12-06",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/end-card-16_9-2.png"
+   },
+   {
+    "headline": "Concorde Flew Supersonic For 27 Years & Only 20 Were Ever Built",
+    "summary": "Concorde flew passengers at Mach 2 from 1976 to 2003, but only 20 were built. Here's why it stayed rare, and why the FAA may reopen supersonic flight.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/concorde-flew-supersonic-27-years-only-20-ever-built/",
+    "day": "2026-12-06",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796218415042.jpg"
+   },
    {
     "headline": "We Tracked All 4 Boeing 747 Dreamlifters For 7 Days: Here's Where They Flew",
     "summary": "Anchorage and Paine Field acted as vital refueling links as the four aging 747s stitched together a global supply chain.",
@@ -2845,46 +2885,6 @@
     "url": "https://simpleflying.com/boeing-777x-new-cabin-architecture-game-changer-for-airlines/",
     "day": "2026-11-26",
     "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/11/the-boeing-777x-s-unique-cabin-design-that-sets-it-apart-from-others.jpg"
-   },
-   {
-    "headline": "How Much Does A GE9X Engine Cost?",
-    "summary": "The engine is built exclusively for the Boeing 777X family of aircraft.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/how-much-ge9x-engine-cost/",
-    "day": "2026-11-26",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795373926713.png"
-   },
-   {
-    "headline": "How Many Miles Per Gallon Does A Boeing 747 Get?",
-    "summary": "The 747 uses vast quantities of fuel, burning through 3,800 gallons every hour. This high fuel burn is equivalent to 0.19 mpg",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/how-many-miles-per-gallon-boeing-747-gets-analysis/",
-    "day": "2026-11-26",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/06/gallon.jpg"
-   },
-   {
-    "headline": "TrueNoord sells Embraer E190 to Nigeria’s Enugu Air",
-    "summary": "Aircraft lessor TrueNoord has completed the sale of an Embraer E190 to Nigerian airline Enugu Air, marking a fleet expansion milestone for the carrier. The aircraft, manufacturer serial number 19000124, will be based at…",
-    "source": "AviTrader",
-    "url": "https://avitrader.com/2026/11/26/truenoord-sells-embraer-e190-to-nigerias-enugu-air/",
-    "day": "2026-11-26",
-    "img": null
-   },
-   {
-    "headline": "HAECO renews NCA maintenance deals in Hong Kong and Shanghai",
-    "summary": "HAECO has renewed its line maintenance agreements with Nippon Cargo Airlines (NCA) at Hong Kong International Airport and Shanghai Pudong International Airport, extending the contracts to 2031 and 2029 respectively. The…",
-    "source": "AviTrader",
-    "url": "https://avitrader.com/2026/11/26/haeco-renews-nca-maintenance-deals-in-hong-kong-and-shanghai/",
-    "day": "2026-11-26",
-    "img": null
-   },
-   {
-    "headline": "Airbus A380 Fuel Burn: How 4 Engines Shape The Superjumbo’s Economics",
-    "summary": "How fuel consumption and parts recalls underscore the legacy of a flying giant.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/airbus-a380-fuel-burn-4-engines-shape-superjumbo-economics/",
-    "day": "2026-11-25",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795114668521.png"
    }
   ],
   "finance": [
@@ -5775,6 +5775,14 @@
   ],
   "defense": [
    {
+    "headline": "‘Unicorn Catch’: Spotters Photograph Two F-117s Flying With an F-16 In Trail on the Sidewinder Low-Level Route",
+    "summary": "Earlier the same day, one of the two Nighthawks, sporting 18 bomb symbols, flew through the “gap” at Point Delta, nearly at eye level with the photographers. Two F-117 Nighthawk stealth jets flying low level with an…",
+    "source": "The Aviationist",
+    "url": "https://theaviationist.com/2026/12/06/unicorn-catch-f-117/",
+    "day": "2026-12-06",
+    "img": "https://theaviationist.com/wp-content/uploads/2026/12/F-117s-and-Viper-1.jpg"
+   },
+   {
     "headline": "How Many Crew Members Does It Take To Fly Air Force One?",
     "summary": "The VC-25A needs four people on its flight deck and up to 30 crew in total. A two-pilot 747-8 replacement could change that.",
     "source": "Simple Flying",
@@ -5789,6 +5797,22 @@
     "url": "https://simpleflying.com/5-heaviest-cargo-aircraft-ranked-maximum-payload-an-225-gone/",
     "day": "2026-12-06",
     "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a-c-5-galaxy-taxis.jpg"
+   },
+   {
+    "headline": "China’s Shiyan-33 Satellite Reportedly Fired an Interceptor at a Missile: What We Know (and What We Don’t)",
+    "summary": "According to Reuters, the satellite launched in March attempted to shoot down a missile launched from China in late October. Whether the intercept succeeded is still unknown. A satellite launched by China on Mar. 27…",
+    "source": "The Aviationist",
+    "url": "https://theaviationist.com/2026/12/06/chinas-shiyan-33-reportedly-fired-an-interceptor-at-a-missile/",
+    "day": "2026-12-05",
+    "img": "https://theaviationist.com/wp-content/uploads/2026/12/China-Anti-Missile-Satellite-1.jpg"
+   },
+   {
+    "headline": "U.S. F-16 Goes Down near Strait of Hormuz, Pilot Rescued by Drone Boat",
+    "summary": "A U.S. Air Force F-16 reportedly went down near the Strait of Hormuz, with the pilot later rescued by a Saronic Corsair drone boat. President Trump confirms pilot is in good condition. A U.S. Air Force F-16 Fighting…",
+    "source": "The Aviationist",
+    "url": "https://theaviationist.com/2026/12/05/us-f-16-goes-down-strait-of-hormuz-pilot-rescued/",
+    "day": "2026-12-05",
+    "img": "https://theaviationist.com/wp-content/uploads/2026/09/9930612.jpg"
    },
    {
     "headline": "Now Airmen, Guardians, Civilians Can Access Microsoft 365 on Personal Phones",
@@ -5845,6 +5869,22 @@
     "url": "https://simpleflying.com/project-arrow-blueprint-maps-f-35a-future-without-gripen/",
     "day": "2026-12-05",
     "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/f-35_heritage_flight_team_performs_in_bell_fort_worth_alliance_airshow.jpg"
+   },
+   {
+    "headline": "Spanish Eurofighter Halcon I Flies for the First Time",
+    "summary": "The first Eurofighter Typhoon built for the Spanish Air and Space Force under the Halcon I contract has conducted its maiden flight from the Airbus facilities in Getafe. Airbus has announced the maiden flight of the…",
+    "source": "The Aviationist",
+    "url": "https://theaviationist.com/2026/12/04/spanish-eurofighter-halcon-i-flies-for-the-first-time/",
+    "day": "2026-12-04",
+    "img": "https://theaviationist.com/wp-content/uploads/2026/12/Spain_Halcon_Eurofighter_1.jpg"
+   },
+   {
+    "headline": "Turkey Could Rejoin F-35 Program After Agreeing to Give Up S-400s, Trump Says",
+    "summary": "Removed from the F-35 program in 2019 over its acquisition of the Russian S-400, Turkey could now rejoin after agreeing to relinquish the system, according to President Donald Trump. Turkey could be admitted back into…",
+    "source": "The Aviationist",
+    "url": "https://theaviationist.com/2026/12/04/turkey-could-rejoin-f-35-program/",
+    "day": "2026-12-04",
+    "img": "https://theaviationist.com/wp-content/uploads/2026/12/US-F-35-Turkey-1.jpg"
    },
    {
     "headline": "US Air Force F-16 Downed Near Iran, Pilot Rescued by Drone Boat",
@@ -6693,46 +6733,6 @@
     "url": "https://www.twz.com/air/ship-killing-arrw-hypersonic-missile-variant-struggling-to-get-full-support-from-lawmakers",
     "day": "2026-11-25",
     "img": "https://www.twz.com/wp-content/uploads/2026/11/senate-arrw-increment-2-hypersonic-missile-funding-brakes.jpg?quality=85"
-   },
-   {
-    "headline": "China’s Cargo Drones Keep Getting Bigger With New W8000",
-    "summary": "Air White Whale’s latest uncrewed cargo plane is its biggest yet, aiming to haul eight tons, as China pushes into a new class of autonomous airlift. The post China’s Cargo Drones Keep Getting Bigger With New W8000…",
-    "source": "The War Zone",
-    "url": "https://www.twz.com/air/chinas-cargo-drones-keep-getting-bigger-with-new-w8000",
-    "day": "2026-11-25",
-    "img": "https://www.twz.com/wp-content/uploads/2026/11/Cargo-Drone-China.jpg?quality=85"
-   },
-   {
-    "headline": "Embraer opens new export route for KC-390 and A-29 through Brazil",
-    "summary": "Embraer has signed an agreement with Brazil’s state-owned aerospace company ALADA to facilitate sales of its KC-390 Millennium… The post Embraer opens new export route for KC-390 and A-29 through Brazil appeared first…",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/embraer-brazil-kc-390-a-29-military-aircraft-exports",
-    "day": "2026-11-25",
-    "img": "https://www.aerotime.aero/images/2026/11/A-Portuguese-Air-Force-KC-390-Millennium-and-an-A-29N-Super-Tucano-flying-in-formation-1200x675.jpg"
-   },
-   {
-    "headline": "Thailand seeks to buy eight remaining Gripen E/F fighters in one order",
-    "summary": "The commander of the Royal Thai Air Force (RTAF), Air Chief Marshal Sakesan Kantha, has briefed Prime Minister… The post Thailand seeks to buy eight remaining Gripen E/F fighters in one order appeared first on AeroTime .",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/thailand-gripen-ef-eight-fighters-single-order",
-    "day": "2026-11-25",
-    "img": "https://www.aerotime.aero/images/2026/11/Two-Saab-Gripen-E-fighter-jets-flying-in-formation-1200x675.jpeg"
-   },
-   {
-    "headline": "RAF moves aircraft undercover overnight over possible drone threats: reports",
-    "summary": "The British Royal Air Force (RAF) is moving military aircraft at its bases undercover overnight due to the… The post RAF moves aircraft undercover overnight over possible drone threats: reports appeared first on…",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/raf-moves-aircraft-undercover-overnight-over-possible-drone-threats-reports",
-    "day": "2026-11-25",
-    "img": "https://www.aerotime.aero/images/2026/11/Eurofighter-Typhoon-RAF-Coningsby-Lincolnshire-1200x675.jpg"
-   },
-   {
-    "headline": "Russia issued flight ban ahead of Romanian F-16 strike on Black Sea drone",
-    "summary": "Romanian Air Force F-16s carried out a mission against an explosive-laden maritime drone near the Neptun Deep offshore… The post Russia issued flight ban ahead of Romanian F-16 strike on Black Sea drone appeared first…",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/romanian-f16-sea-drone-russian-flight-ban-black-sea",
-    "day": "2026-11-25",
-    "img": "https://www.aerotime.aero/images/2026/11/Two-Romanian-Air-Force-F-16-Fighting-Falcon-fighter-jets-fly-in-formation-1200x675.jpg"
    }
   ],
   "others": []
