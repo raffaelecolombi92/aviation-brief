@@ -1,7 +1,15 @@
 {
- "generated": "2026-12-05T23:44+00:00",
+ "generated": "2026-12-06T05:25+00:00",
  "sections": {
   "network": [
+   {
+    "headline": "It's Getting Harder To Tell The Difference Between Business Class & First: Did Airlines Ever Want It This Way?",
+    "summary": "Why first class is no longer as popular today as in the past, and where it still shines.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/getting-harder-tell-difference-business-class-first-airlines-ever-want-it-this-way/",
+    "day": "2026-12-06",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795907930893.png"
+   },
    {
     "headline": "How Much Does It Cost To Fly Delta One?",
     "summary": "Breaking down the cost and benefits of Delta's revamped business class.",
@@ -951,14 +959,6 @@
     "summary": "Published at 0000PCT / 0700GMT 01DEC26 BermudAir last week filed operational schedule for Northern summer 2027 season, which includes the launch of 17 new routes from May 2027. Belize City – San Antonio eff 20MAY27 2…",
     "source": "AeroRoutes",
     "url": "https://www.aeroroutes.com/eng/261201-2t1h27",
-    "day": "2026-12-01",
-    "img": null
-   },
-   {
-    "headline": "Trinity Airways Adds Seoul – Siem Reap From late-Dec 2026",
-    "summary": "Published at 2300PCT 30NOV26 / 0600GMT 01DEC26 Trinity Airways from late-December 2026 plans to expand service to Cambodia, with the addition of Seoul Incheon – Siem Reap route. Boeing 737 MAX 8 aircraft to serve this…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261130-twnw26sai",
     "day": "2026-12-01",
     "img": null
    }
@@ -1927,6 +1927,22 @@
   ],
   "fleet": [
    {
+    "headline": "Here’s How Much Range The Airbus A350-1000 Has Compared To The Boeing 777-300ER",
+    "summary": "The Airbus A350-1000 and Boeing 777-300ER are long-haul aviation titans, but the A350's slight edge in range may not be as decisive as it seems.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/how-much-more-range-a350-1000-has-vs-boeing-777-300er/",
+    "day": "2026-12-06",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/03/here-s-how-much-range-the-airbus-a350-1000-has-compared-to-the-boeing-777-300er.jpg"
+   },
+   {
+    "headline": "These Are The Oldest Boeing 737s Southwest Airlines Flies In 2026",
+    "summary": "Southwest is still relying on 737s that are over 20 years old for daily rotations across the US.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/oldest-boeing-737s-southwest-airlines-flies-2026/",
+    "day": "2026-12-06",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795375725469-1.png"
+   },
+   {
     "headline": "Why Engine Manufacturers Actually Detonate Engines During Rigorous Testing Phases",
     "summary": "The explosive demands of jet engine certification trials.",
     "source": "Simple Flying",
@@ -2869,22 +2885,6 @@
     "url": "https://www.aerotime.aero/articles/nasa-commercial-supersonic-flight-x-59-arrival",
     "day": "2026-11-25",
     "img": "https://www.aerotime.aero/images/2026/11/NASA-X-59-aircraft-1200x675.jpg"
-   },
-   {
-    "headline": "K2 Aviation strengthens portfolio with purchase of six Boeing aircraft from SMBC",
-    "summary": "Dublin-based K2 Aviation is strengthening its aircraft portfolio with the acquisition of six Boeing 737-800 Next Generation aircraft… The post K2 Aviation strengthens portfolio with purchase of six Boeing aircraft from…",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/k2-aviation-portfolio-purchase-boeing-aircraft-smbc",
-    "day": "2026-11-25",
-    "img": "https://www.aerotime.aero/images/2026/11/Boeing-737-800-NG-1200x675.jpg"
-   },
-   {
-    "headline": "Malaysia Aviation Group orders 10 Boeing 787s to replace its Airbus A350 fleet",
-    "summary": "Malaysia Aviation Group (MAG) has ordered 10 Boeing 787 Dreamliners directly from Boeing, with options for six more,… The post Malaysia Aviation Group orders 10 Boeing 787s to replace its Airbus A350 fleet appeared…",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/malaysia-aviation-group-orders-10-boeing-787s-to-replace-its-airbus-a350-fleet",
-    "day": "2026-11-25",
-    "img": "https://www.aerotime.aero/images/2026/11/Untitled-Design-2026-11-25T121054.228-1200x675.jpg"
    }
   ],
   "finance": [
@@ -3851,6 +3851,14 @@
   ],
   "bizav": [
    {
+    "headline": "Jensen Huang, Taylor Swift share same private jet company",
+    "summary": "Nvidia CEO Jensen Huang was spotted earlier this year arriving in Taipei, Taiwan, aboard a VistaJet Bombardier Global 7500 The post Jensen Huang, Taylor Swift share same private jet company appeared first on Private Jet…",
+    "source": "Private Jet Card Comparisons",
+    "url": "https://privatejetcardcomparisons.com/2026/12/05/jensen-huang-taylor-swift-share-same-private-jet-company/",
+    "day": "2026-12-06",
+    "img": null
+   },
+   {
     "headline": "Bombardier workers vow to crank up the pressure after rejecting new contract",
     "summary": "Bombardier workers in Montreal represented by the International Association of Machinists and Aerospace Workers (IAM) have vowed to… The post Bombardier workers vow to crank up the pressure after rejecting new contract…",
     "source": "AeroTime",
@@ -4801,17 +4809,17 @@
     "url": "https://www.businessairportinternational.com/news/security-briefings/escalating-protest-violence-across-france.html",
     "day": "2026-11-03",
     "img": null
-   },
-   {
-    "headline": "Western Aircraft marks 300th PC-12 delivery and 30 years as Pilatus dealer",
-    "summary": "Western Aircraft has delivered its 300th new PC-12, a PC-12 PRO (serial number 3107), while simultaneously marking the delivery of its 30th PC-24 and its 30th anniversary as an Authorized [...] The post Western Aircraft…",
-    "source": "Business Airport International",
-    "url": "https://www.businessairportinternational.com/news/western-aircraft-marks-300th-pc-12-delivery-and-30-years-as-pilatus-dealer.html",
-    "day": "2026-11-03",
-    "img": null
    }
   ],
   "policy": [
+   {
+    "headline": "Mid-Flight Throttle Jam Triggers FAA's Second Airbus A220 Safety Order In A Week",
+    "summary": "Crew struggle with a jammed thrust lever reveals a hidden assembly fault and prompts rapid safety actions industrywide.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/mid-flight-throttle-jam-faa-second-airbus-a220-safety-order/",
+    "day": "2026-12-06",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/airbus-a220-breeze-airways-las-vegas.jpg"
+   },
    {
     "headline": "MH370 victims’ families say new search for missing aircraft begins this weekend",
     "summary": "The families of those traveling on Malaysia Airlines Flight MH370, which disappeared from radar in 2014, have declared… The post MH370 victims’ families say new search for missing aircraft begins this weekend appeared…",
@@ -5763,17 +5771,17 @@
     "url": "https://www.greenairnews.com/?p=9601&utm_source=rss&utm_medium=rss&utm_campaign=news-extra-september-2026",
     "day": "2026-09-29",
     "img": null
-   },
-   {
-    "headline": "Synthetic aviation fuel projects advance in Europe, Africa, US and China",
-    "summary": "Zurich-based synthetic fuel startup Synhelion has signed a MoU with the Moroccan government to develop...",
-    "source": "GreenAir News",
-    "url": "https://www.greenairnews.com/?p=9588&utm_source=rss&utm_medium=rss&utm_campaign=synthetic-aviation-fuel-projects-advance-in-europe-africa-us-and-china",
-    "day": "2026-09-29",
-    "img": null
    }
   ],
   "defense": [
+   {
+    "headline": "The 5 Heaviest Cargo Aircraft Ranked By Maximum Payload Now That The An-225 Is Gone",
+    "summary": "The five super heavyweight freighters vying for Mriya's vacant crown as the world's largest airlifter.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/5-heaviest-cargo-aircraft-ranked-maximum-payload-an-225-gone/",
+    "day": "2026-12-06",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a-c-5-galaxy-taxis.jpg"
+   },
    {
     "headline": "Now Airmen, Guardians, Civilians Can Access Microsoft 365 on Personal Phones",
     "summary": "The Department of the Air Force’s Chief Information Officer started a program last month to give Airmen, Guardians, and civilians across the department secure access to Microsoft applications like Teams and Outlook from…",
@@ -6725,14 +6733,6 @@
     "url": "https://www.aerotime.aero/articles/turkish-air-force-cougar-helicopter-crash-eskisehir",
     "day": "2026-11-25",
     "img": "https://www.aerotime.aero/images/2026/11/A-Turkish-Air-Force-AS532-Cougar-helicopter-takes-off-1200x675.jpg"
-   },
-   {
-    "headline": "GTS wins US Air Force engine sustainment contract",
-    "summary": "Global Turbine Services, Inc. (GTS) has been selected as one of two contractors for a major US Air Force F108 engine sustainment contract, which has a combined maximum value of U$871 million. Announced on November 20…",
-    "source": "AviTrader",
-    "url": "https://avitrader.com/2026/11/25/gts-wins-us-air-force-engine-sustainment-contract/",
-    "day": "2026-11-25",
-    "img": null
    }
   ],
   "others": []
