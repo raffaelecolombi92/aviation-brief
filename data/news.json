@@ -1,7 +1,23 @@
 {
- "generated": "2026-12-06T23:50+00:00",
+ "generated": "2026-12-07T05:47+00:00",
  "sections": {
   "network": [
+   {
+    "headline": "How Much A Ticket On Pan Am's Boeing 747 Cost In 1970 Compared With Today",
+    "summary": "A New York–London round trip on Pan Am's 747 cost about $550 in 1970, or roughly $4,800 today. A similar economy fare now runs about $500 to $600.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/how-much-a-ticket-on-pan-ams-boeing-747-cost-in-1970-compared-with-today/",
+    "day": "2026-12-07",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796218463123.jpg"
+   },
+   {
+    "headline": "Which Airline Flies The Longest Embraer E175 Route In The US In 2026?",
+    "summary": "The furthest puddle jumps in the portfolio of Embraer's popular regional jet.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/airline-flies-longest-embraer-e175-route-us-2026/",
+    "day": "2026-12-07",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795374838061.png"
+   },
    {
     "headline": "Southwest Airlines Flight Delayed 3 Hours After Forward-Door Maintenance Issue At DCA",
     "summary": "A Southwest Boeing 737 was delayed at Washington Reagan after a jet bridge became caught in its door, disrupting its next flight to Nashville.",
@@ -943,22 +959,6 @@
     "summary": "Published at 1000PCT / 1700GMT 01DEC26 KLM during Northern summer 2027 season plans to resume 3 European destinations, including 2 previously served on regular scheduled basis until late-1960s, based on published…",
     "source": "AeroRoutes",
     "url": "https://www.aeroroutes.com/eng/261201-klns27eu",
-    "day": "2026-12-01",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "KLM NS27 A321neo Network Addition",
-    "summary": "Published at 0900PCT / 1600GMT 01DEC26 KLM during Northern summer 2027 season plans to expand Airbus A321neo operational network, including service to The Middle East. Planned A321neo network additions as of 29NOV26 as…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261201-klns2732q",
-    "day": "2026-12-01",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "Cyprus Airways Adds London Stansted in NS27",
-    "summary": "Published at 0800PCT / 1500GMT 01DEC26 Cyprus Airways in Northern summer 2027 season plans to launch service to London, where the airline schedules Larnaca – London Stansted route. From 23APR27, Airbus A320 aircraft to…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261201-cyns27stn",
     "day": "2026-12-01",
     "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
    }
@@ -5775,6 +5775,14 @@
   ],
   "defense": [
    {
+    "headline": "US Fighter Jet Accidentally Shot Down F-16 Near Iran, Pentagon Says",
+    "summary": "The downing of a U.S. Air Force F-16 Fighting Falcon near Iran on Dec. 4 was the result of friendly fire from another American fighter aircraft, U.S. Central Command said Dec. 6. The post US Fighter Jet Accidentally…",
+    "source": "Air & Space Forces Mag",
+    "url": "https://www.airandspaceforces.com/us-fighter-jet-accidentally-shot-down-f-16-iran-pentagon/",
+    "day": "2026-12-07",
+    "img": "https://www.airandspaceforces.com/app/uploads/2026/12/10120441-900x600.jpg"
+   },
+   {
     "headline": "‘Unicorn Catch’: Spotters Photograph Two F-117s Flying With an F-16 In Trail on the Sidewinder Low-Level Route",
     "summary": "Earlier the same day, one of the two Nighthawks, sporting 18 bomb symbols, flew through the “gap” at Point Delta, nearly at eye level with the photographers. Two F-117 Nighthawk stealth jets flying low level with an…",
     "source": "The Aviationist",
@@ -6725,14 +6733,6 @@
     "url": "https://www.twz.com/air/final-kc-46-tankers-under-original-contract-with-boeing-ordered-by-usaf",
     "day": "2026-11-25",
     "img": "https://www.twz.com/wp-content/uploads/2026/11/kc-46-tanker-f-16-f-22-refuel-usaf-vision.jpg?quality=85"
-   },
-   {
-    "headline": "Ship-Killing ARRW Hypersonic Missile Variant Struggling To Get Full Support From Lawmakers",
-    "summary": "Senators are also moving to scale back funding for a new air-launched ballistic missile program. The post Ship-Killing ARRW Hypersonic Missile Variant Struggling To Get Full Support From Lawmakers appeared first on TWZ .",
-    "source": "The War Zone",
-    "url": "https://www.twz.com/air/ship-killing-arrw-hypersonic-missile-variant-struggling-to-get-full-support-from-lawmakers",
-    "day": "2026-11-25",
-    "img": "https://www.twz.com/wp-content/uploads/2026/11/senate-arrw-increment-2-hypersonic-missile-funding-brakes.jpg?quality=85"
    }
   ],
   "others": []
