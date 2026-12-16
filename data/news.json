@@ -1,7 +1,175 @@
 {
- "generated": "2026-12-15T15:12+00:00",
+ "generated": "2026-12-16T08:18+00:00",
  "sections": {
   "network": [
+   {
+    "headline": "Ryanair quits A4E in dispute with Lufthansa and Air France-KLM",
+    "summary": "Ryanair announced its departure from Airlines for Europe (A4E) on December 15, 2026, following a dispute with Lufthansa… The post Ryanair quits A4E in dispute with Lufthansa and Air France-KLM appeared first on AeroTime…",
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/ryanair-quits-a4e-eu-airline-ownership-dispute",
+    "day": "2026-12-16",
+    "img": "https://www.aerotime.aero/images/2026/12/Ryanair-Boeing-737-MAX-8-200-EI-HGO-1200x675.jpg"
+   },
+   {
+    "headline": "SWISS Moves A350 Mumbai Debut to late-Dec 2026",
+    "summary": "Published at 0100PCT / 0800GMT 16DEC26 Swiss International Air Lines (SWISS) in recent weeks filed revised launch date of Airbus A350-900 aircraft on Zurich – Mumbai route. Initially scheduled from 15DEC26, the A350…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261216-lxnw26bom",
+    "day": "2026-12-16",
+    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
+   },
+   {
+    "headline": "Delta Adjusts Seattle – Tokyo Narita Schedule in 2027",
+    "summary": "Published at 0000PCT / 0700GMT 16DEC26 Delta during the weekend of 13DEC26’s schedule update revised Seattle – Tokyo Narita route in 2027. Initially filed as default schedule for infinite date when service resumes on…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261216-dlns27nrt",
+    "day": "2026-12-16",
+    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
+   },
+   {
+    "headline": "Korean Air NW27 Guam Preliminary Aircraft Changes",
+    "summary": "Published at 2300PCT 15DEC26 / 0600GMT 16DEC26 Korean Air in its preliminary schedule filing for Northern winter 2027/28 season tentatively lists aircraft changes on Seoul Incheon – Guam route. From 31OCT27, the Skyteam…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261215-kenw27gum",
+    "day": "2026-12-16",
+    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
+   },
+   {
+    "headline": "ANA March 2027 Tokyo Haneda – Hong Kong Aircraft Changes",
+    "summary": "Published at 2200PCT 15DEC26 / 0500GMT 16DEC26 ANA during the month of March 2027 schedules aircraft changes on 1 of 2 daily Tokyo Haneda – Hong Kong flight. From 01MAR27 to 20MAR27, NH859/860 to be operated by…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261215-nhmar27hkg",
+    "day": "2026-12-16",
+    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
+   },
+   {
+    "headline": "Philippine Airlines Feb 2027 Boeing 777 Da Nang Flights",
+    "summary": "Published at 2100PCT 15DEC26 / 0400GMT 16DEC26 Philippine Airlines in February 2027 schedules limited time Boeing 777-300ER aircraft operation on Manila – Da Nang route. The 777-300ER will operate on 05FEB27 and…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261215-prfeb27dad",
+    "day": "2026-12-16",
+    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
+   },
+   {
+    "headline": "China Southern Adds A350 Guangzhou – Ho Chi Minh City Flights in 1Q27",
+    "summary": "Published at 2000PCT 15DEC26 / 0300GMT 16DEC26 China Southern in the first quarter of 2027 schedules Airbus A350-900 operations on Guangzhou – Ho Chi Minh City route. From 29JAN27 to 19FEB27 (except 05FEB27 – 07FEB27)…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261215-cz1q27sgn",
+    "day": "2026-12-16",
+    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
+   },
+   {
+    "headline": "Cambodia Airways 1Q27 One-Time Macau – Dili Flight",
+    "summary": "Published at 1900PCT 15DEC26 / 0200GMT 16DEC26 Cambodia Airways in the first quarter of 2027 schedules one-time Macau – Dili flight, operating as scheduled charter on board Airbus A320. Schedule filing currently shows…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261216-kr1q27dil",
+    "day": "2026-12-16",
+    "img": null
+   },
+   {
+    "headline": "Malaysia Airlines NS27 Fukuoka Service Changes – 13DEC26",
+    "summary": "Published at 1800PCT 15DEC26 / 0100GMT 16DEC26 Malaysia Airlines in September and October 2027 schedules service increase on Kuala Lumpur – Fukuoka route, where the airline lists 1 daily flight for the period of 02SEP27…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261215-mhns27fuk",
+    "day": "2026-12-16",
+    "img": null
+   },
+   {
+    "headline": "VietJet Air Adds Da Nang – Delhi From March 2027",
+    "summary": "Published at 1701PCT 15DEC26 / 0001GMT 16DEC26 VietJet Air from March 2027 continues to expand service to India, with the new Da Nang – Delhi route scheduled to commence on 05MAR27. Airbus A321 aircraft to serve this…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261215-vjmar27daddel",
+    "day": "2026-12-16",
+    "img": null
+   },
+   {
+    "headline": "Here's What Cabin Crew Notice About Passengers Flying Business Class For The 1st Time",
+    "summary": "Premium cabin demand has only continued to grow.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/what-cabin-crew-notice-about-passengers-flying-business-class-for-1st-time/",
+    "day": "2026-12-15",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/1st-time.jpg"
+   },
+   {
+    "headline": "Boeing delivers first 737-7 (N7209U) to Southwest Airlines",
+    "summary": "Boeing announced on December 15, 2026, that it had delivered the first Boeing 737-7 MAX 7 to launch customer Southwest Airlines, marking a major milestone for the smallest and longest-range member of the 737 MAX family.…",
+    "source": "World Airline News",
+    "url": "https://worldairlinenews.com/2026/12/15/boeing-delivers-first-737-7-n7209u-to-southwest-airlines/",
+    "day": "2026-12-15",
+    "img": "https://worldairlinenews.com/wp-content/uploads/2026/12/boeing-delivers-first-737-7.jpeg"
+   },
+   {
+    "headline": "Today’s Latest Airline News from Airline News Daily — December 15, 2026",
+    "summary": "Air Tahiti Nui returns to Sydney after 17 years WestJet Calgary–São Paulo, Western Canada’s only South America nonstop TAAG Angola pilots suspend month-long strike SpiceJet loses SAT appeal on trading suspension Porter…",
+    "source": "World Airline News",
+    "url": "https://worldairlinenews.com/2026/12/15/todays-latest-airline-news-from-airline-news-daily-december-15-2026/",
+    "day": "2026-12-15",
+    "img": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC93b3JsZGFpcmxpbmVuZXdzLmNvbVwvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNVwvMDJcL2ltYWdlLmpwZz9maXQ9OTYwJTJDOTYwJnNzbD0xIiwidHh0IjoiV29ybGQgQWlybGluZSBOZXdzIiwidGVtcGxhdGUiOiJlZGdlIiwiZm9udCI6IiIsImJsb2dfaWQiOjY3MTI0NTN9.AZQQI63TBpVK5odFPCB2hTjNY5gjsyJc2Ln9OkpBgd0MQ"
+   },
+   {
+    "headline": "Jin Air Begins A321neo Fukuoka Service From mid-Dec 2026",
+    "summary": "Published at 1600PCT / 2300GMT 15DEC26 Jin Air later this week plans to assign 220-seater A321neo aircraft on international routes, initially scheduled on Seoul Incheon – Fukuoka route. From 17DEC26 to 31JAN27, 3 of 5…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261215-ljdec26fuk",
+    "day": "2026-12-15",
+    "img": null
+   },
+   {
+    "headline": "Qantas Adds A321XLR Sydney – Cairns Service in 2H27",
+    "summary": "Published at 1500PCT / 2200GMT 15DEC26 Qantas in the second half of 2027 schedules Airbus A321XLR service on Sydney – Cairns route, operating as QF922/923 on weekends. From 03JUL27, A321XLR operates on Day 6, switching…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261215-qf2h27cns",
+    "day": "2026-12-15",
+    "img": null
+   },
+   {
+    "headline": "Austrian Adds Seasonal Vienna – Perth From Dec 2027",
+    "summary": "Published at 1400PCT / 2100GMT 15DEC26 Austrian Airlines today (15DEC26) announced the launch of Vienna – Perth route, marking the carrier’s return to Australia since March 2007. From Vienna, the airline’s Boeing 787-9…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261215-osnw27per",
+    "day": "2026-12-15",
+    "img": null
+   },
+   {
+    "headline": "Malaysia Airlines 2Q27 Paris Service Reductions",
+    "summary": "Published at 1300PCT / 2000GMT 15DEC26 Malaysia Airlines in the second quarter of 2027 is adjusting Kuala Lumpur – Paris Charles de Gaulle service. The routine seasonal service reductions will see the carrier operating…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261215-mh2q27cdg",
+    "day": "2026-12-15",
+    "img": null
+   },
+   {
+    "headline": "Starlux Further Expands Taipei – Prague Flights in NS27",
+    "summary": "Published at 1200PCT / 1900GMT 15DEC26 Starlux Airlines as of Tuesday 15DEC26 filed additional service changes on Taipei Taoyuan – Prague route during Northern summer 2027 season. Previously reported, the airline has…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261215-jxns27prg",
+    "day": "2026-12-15",
+    "img": null
+   },
+   {
+    "headline": "Eurowings NS27 Berlin – Baghdad Capacity Increases",
+    "summary": "Published at 1100PCT / 1800GMT 15DEC26 Eurowings in Northern summer 2027 season schedules capacity increase on its weekly Berlin – Baghdad route, where the airline plans 224-seater Airbus A321neo aircraft from 29MAR27…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261215-ewns27berbgw",
+    "day": "2026-12-15",
+    "img": null
+   },
+   {
+    "headline": "Eurowings Expands SunExpress Codeshare in 2027",
+    "summary": "Published at 1000PCT / 1700GMT 15DEC26 Eurowings from March 2027 plans to expand codeshare partnership with SunExpress, covering additional routes, including between Germany and Bodrum as well as Dalaman, and Izmir –…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261215-ewxqcodeshare",
+    "day": "2026-12-15",
+    "img": null
+   },
+   {
+    "headline": "Pegasus NS27 Istanbul Network Additions",
+    "summary": "Published at 0900PCT / 1600GMT 15DEC26 Turkish carrier Pegasus Airlines during Northern summer 2027 season schedules 3 new European routes from Istanbul Sabiha Gokcen. Planned network additions include the following.…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261215-pcns27saw",
+    "day": "2026-12-15",
+    "img": null
+   },
    {
     "headline": "Looking Beyond Boeing: flydubai Confirms 150-Jet A321neo Order",
     "summary": "flydubai has confirmed that it has put pen to paper with Airbus on a firm order for some 150 A321neo narrowbody twinjets. The deal has been a long time in the making, with the two parties initially signing a memorandum…",
@@ -793,177 +961,65 @@
     "url": "https://www.aerotime.aero/articles/ryanair-boss-on-consolidation-ets-abolition-and-plans-to-return-to-ukraine",
     "day": "2026-12-10",
     "img": "https://www.aerotime.aero/images/2026/12/ryanair-at-capa-1200x675.JPG"
-   },
-   {
-    "headline": "The comeback can: American’s inflight recycling program supports its own",
-    "summary": "American Airlines, in partnership with The Coca-Cola Company, announced a one-time $50,000 donation to Wings Foundation® and renewed its commitment to its onboard recycling program to support Wings. The donation and…",
-    "source": "World Airline News",
-    "url": "https://worldairlinenews.com/2026/12/10/the-comeback-can-americans-inflight-recycling-program-supports-its-own/",
-    "day": "2026-12-10",
-    "img": "https://worldairlinenews.com/wp-content/uploads/2026/12/261207-Recycling-Hero.jpg"
-   },
-   {
-    "headline": "Emirates 1Q27 Selected A380 Service Reductions – 10DEC26",
-    "summary": "Published at 0700PCT / 1400GMT 10DEC26 Emirates this week filed Airbus A380 service changes in the first quarter of 2027. Planned service changes as of 10DEC26 includes the following. Dubai – Dusseldorf 16JAN27 –…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261210-ek1q27388",
-    "day": "2026-12-10",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "SriLankan Airlines 1Q27 Gan Island Frequency Changes",
-    "summary": "Published at 0600PCT / 1300GMT 10DEC26 SriLankan Airlines in the first quarter of 2027 is adjusting service on Colombo – Gan Island route, as the carrier schedules 2 weekly flights from 21JAN27 to 26MAR27, instead of 3…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261210-ul1q27gan",
-    "day": "2026-12-10",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "Starlux Increases Taipei – Phoenix Flights in NS27",
-    "summary": "Published at 0500PCT / 1200GMT 10DEC26 Starlux Airlines this week filed service increase on Taipei Taoyuan – Phoenix route, where the airline plans to increase from 4 to 5 weekly from 28MAR27. This route is operated by…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261210-jxns27phx",
-    "day": "2026-12-10",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "Ethiopian Expands Durban Capacity in Dec 2026/Jan 2027",
-    "summary": "Published at 0400PCT / 1100GMT 10DEC26 Ethiopian Airlines this week is resuming Addis Ababa – Durban service, last served until July 2017. Previously reported on AeroRoutes , Ethiopian will operate 1 daily flight from…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261210-etdec26dur",
-    "day": "2026-12-10",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "Volotea NS27 Network Additions – 06DEC26",
-    "summary": "Published at 0300PCT / 1000GMT 10DEC26 Volotea during Northern summer 2027 season schedules 4 new seasonal routes, recently opened for reservations. Montpellier – Bari 25JUN27 – 03SEP27 2 weekly A320 Montpellier –…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261210-v7ns27",
-    "day": "2026-12-10",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "Iberia 3Q27 European Routes Additions – 06DEC26",
-    "summary": "Published at 0200PCT / 0900GMT 10DEC26 Iberia in the third quarter of 2027 schedules 2 additional seasonal European routes, with service to Kefallinia and Malta. Planned operations as follows. Madrid – Kefallinia…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261210-ib3q27eu",
-    "day": "2026-12-10",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "Iberia Adds Mahon – Girona in 3Q27",
-    "summary": "Published at 0100PCT / 0800GMT 10DEC26 Iberia in the third quarter of 2027 plans to add seasonal service on Mahon – Girona route, on board Air Nostrum ATR72 aircraft. The airline will operate this route twice weekly…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261210-ib3q27mahgro",
-    "day": "2026-12-10",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "Wizz Air Expands Spain Domestic Service From mid-Dec 2026",
-    "summary": "Published at 0000PCT / 0700GMT 10DEC26 Wizz Air starting next week is expanding domestic service in Spain, including the addition of 2 domestic routes. Madrid – Almeria eff 14DEC26 3 weekly A321neo Madrid – Jerez de la…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261210-w4dec26es",
-    "day": "2026-12-10",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "Saudia Removes Riyadh – Tokyo 1Q27 Launch",
-    "summary": "Published at 2200PCT 09DEC26 / 0400GMT 10DEC26 Saudia in this week’s schedule update cancelled planned service launch on Riyadh – Tokyo Narita during Northern winter 2026/27 season. Prior to reservation closure and…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261209-sv1q27nrt",
-    "day": "2026-12-10",
-    "img": null
-   },
-   {
-    "headline": "Edelweiss Schedules A340-300 Service until mid-Jan 2027",
-    "summary": "Published at 2130PCT 09DEC26 / 0330GMT 10DEC26 Edelweiss Air in recent schedule update filed last Airbus A340-300 scheduled operation, currently scheduled until mid-January 2027. Planned A340-300 operational routes up…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261209-wkjan27343",
-    "day": "2026-12-10",
-    "img": null
-   },
-   {
-    "headline": "SWISS Tentatively Lists A340 Schedule until late-Oct 2027",
-    "summary": "Published at 2100PCT 09DEC26 / 0300GMT 10DEC26 Swiss International Air Lines (SWISS) in recent weeks gradually extended schedule filing into Northern winter 2027/28 season, which does not include the listing of Airbus…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261209-lxns27343",
-    "day": "2026-12-10",
-    "img": null
-   },
-   {
-    "headline": "British Airways NS27 London Heathrow – Vancouver Aircraft Changes",
-    "summary": "Published at 2000PCT 09DEC26 / 0300GMT 10DEC26 British Airways in recent schedule update filed operational aircraft changes on London Heathrow – Vancouver route for Northern summer 2027 season. * BA085/084 29JUN27 –…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261209-bans27yvr",
-    "day": "2026-12-10",
-    "img": null
-   },
-   {
-    "headline": "Crestone Air Partners appoints Tomas Kennes as CTO",
-    "summary": "Crestone Air Partners has appointed Tomas Kennes as Chief Technical Officer (CTO), effective January 1, 2027, succeeding Andreas Goericke, who will retire on December 31 after more than 40 years in the aviation…",
-    "source": "AviTrader",
-    "url": "https://avitrader.com/2026/12/10/crestone-air-partners-appoints-tomas-kennes-as-cto/",
-    "day": "2026-12-10",
-    "img": null
-   },
-   {
-    "headline": "Riyadh Air Restores Additional Riyadh Routes in mid-Dec 2026",
-    "summary": "Published at 1900PCT 09DEC26 / 0200GMT 10DEC26 Riyadh Air from mid-December 2026 continues to restore service at Riyadh , with following routes to be served from 15DEC26. Riyadh – Cairo eff 15DEC26 1 daily 787-9 Riyadh…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261209-rxdec26",
-    "day": "2026-12-10",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "IndiGo Increases Kochi – Abu Dhabi From Dec 2026",
-    "summary": "Published at 1800PCT 09DEC26 / 0100GMT 10DEC26 Indian low-cost carrier IndiGo from mid-December 2026 schedules service increase on Kochi – Abu Dhabi service. From 16DEC26, the airline operates 13 weekly flights, instead…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261209-6edec26auh",
-    "day": "2026-12-10",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "IndiGo NW26 East Asia Service Changes – 09DEC26",
-    "summary": "Published at 1701PCT 09DEC26 / 0001GMT 10DEC26 Indian low-cost carrier IndiGo in recent weeks filed additional service changes to East Asia for the remainder of Northern winter 2026/27 season. Planned changes as of…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261209-6enw26ea",
-    "day": "2026-12-10",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "The Inflight Addition That United Airlines Passengers Are Raving About",
-    "summary": "United's new premium-heavy layout on its Boeing 787-9 fleet is designed to compete with the world's best airlines.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/new-inflight-addition-that-united-airlines-passengers-are-raving-about/",
-    "day": "2026-12-09",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/03/brand-new-inflight.jpg"
-   },
-   {
-    "headline": "The Ex-Flight Attendant Who Scored Hundreds Of Free Flights By Posing As A Pilot For Nearly 5 Years",
-    "summary": "A surprising story that asks questions about security procedures.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/flight-attendant-posing-pilot-free-flights-scam/",
-    "day": "2026-12-09",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/shutterstock_2078055214.jpeg"
-   },
-   {
-    "headline": "Breeze Airways Scrapping 7-Year-Old Airbus A220-300 That It Never Actually Flew",
-    "summary": "A former EgyptAir A220 transferred to Breeze for spare engines is now being dismantled for parts.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/breeze-airways-scrapping-7-year-old-airbus-a220-300-never-actually-flew/",
-    "day": "2026-12-09",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/airbus_a220-371-n216bz.jpg"
-   },
-   {
-    "headline": "Hundreds of free flights posing as pilot land former flight attendant in prison",
-    "summary": "In a real-life twist on the film Catch Me If You Can, a former flight attendant who posed… The post Hundreds of free flights posing as pilot land former flight attendant in prison appeared first on AeroTime .",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/fake-pilot-dallas-pokornik-free-flights-prison",
-    "day": "2026-12-09",
-    "img": "https://www.aerotime.aero/images/american_airlines_offer_19_pct_increase_to_pilots.jpg"
    }
   ],
   "airports": [
+   {
+    "headline": "Austrian Airlines' 16-Hour Nonstop Flights To Australia: Do They Make Sense?",
+    "summary": "The existing Vienna-Perth market is absolutely tiny...",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/austrian-airlines-16-hour-nonstop-flights-to-australia/",
+    "day": "2026-12-16",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/455-austrian-airlines-boeing-787-tom_aviation-_-shutterstock_cropped.jpg"
+   },
+   {
+    "headline": "At Least 5 Passenger Jets Declare Emergencies In Severe Turbulence Near Washington Dulles",
+    "summary": "Severe weather caused widespread disruption, with flights diverted across the East Coast.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/passenger-jets-declare-emergencies-severe-turbulence-washington-dulles/",
+    "day": "2026-12-16",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-airlines-boeing-787-flying-over-washington-dulles-atc-tower.jpg"
+   },
+   {
+    "headline": "Avolta extends Swiss motorway concession agreements",
+    "summary": "Avolta has gained long-term extensions to its Münsingen East and West and its Pieterlen motorway service agreements.",
+    "source": "Moodie Davitt Report",
+    "url": "https://moodiedavittreport.com/avolta-extends-swiss-motorway-concession-agreements/?utm_source=rss&utm_medium=rss&utm_campaign=avolta-extends-swiss-motorway-concession-agreements",
+    "day": "2026-12-16",
+    "img": null
+   },
+   {
+    "headline": "United Airlines Opens Massive 25,000-Square-Foot Lounge With Its Largest-Ever Outdoor Terrace",
+    "summary": "United's largest San Francisco United Club features 500 seats and a sprawling outdoor terrace with panoramic airfield views.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/united-airlines-opens-25000-foot-lounge-largest-outdoor-terrace/",
+    "day": "2026-12-15",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/outdoor_airport_terrace_1920x1080.jpg"
+   },
+   {
+    "headline": "Airbus ramps up A350F trials as second flight test aircraft takes to the skies",
+    "summary": "A second Airbus A350F flight test aircraft has taken to the skies for the first time as the… The post Airbus ramps up A350F trials as second flight test aircraft takes to the skies appeared first on AeroTime .",
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/airbus-a350f-second-flight-test-aircraft-maiden",
+    "day": "2026-12-15",
+    "img": "https://www.aerotime.aero/images/2026/12/Airbus-A350-flight-test-aircraft-1200x675.jpg"
+   },
+   {
+    "headline": "Plaza Premium Group commits US$30 million to accelerate Latin American expansion",
+    "summary": "The airport hospitality specialist is targeting 15 lounges in Brazil by the end of 2027, alongside five upcoming openings in Chile, as it builds on a decade of operations in the region.",
+    "source": "Moodie Davitt Report",
+    "url": "https://moodiedavittreport.com/plaza-premium-group-commits-us30-million-to-latin-american-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=plaza-premium-group-commits-us30-million-to-latin-american-expansion",
+    "day": "2026-12-15",
+    "img": null
+   },
+   {
+    "headline": "FEATURE: Beyond lounge access – bringing financial services brands to life at the airport",
+    "summary": "As banks and payment networks invest in increasingly distinctive airport experiences, lounges are becoming a new way to build relationships with customers. Drawing on Airport Dimensions’ expertise in developing…",
+    "source": "Passenger Terminal Today",
+    "url": "https://www.passengerterminaltoday.com/features/feature-beyond-lounge-access-bringing-financial-services-brands-to-life-at-the-airport.html",
+    "day": "2026-12-15",
+    "img": "https://www.passengerterminaltoday.com/wp-content/uploads/2026/12/SapphireLGA-004_medium.jpg-e1797347558145.jpeg"
+   },
    {
     "headline": "Emirates Axes All Airbus A380 Flights On Major US Route: See Map Now",
     "summary": "The Gulf giant has removed all superjumbo services to Washington Dulles for 2027...",
@@ -1867,65 +1923,65 @@
     "url": "https://simpleflying.com/seattle-tacoma-3rd-runway-bet-finally-paying-off-18-years-later/",
     "day": "2026-12-04",
     "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/seattle-tacoma-airport-from-the-air.png"
-   },
-   {
-    "headline": "Seattle-Tacoma Airport’s Expansion Plans Freeze As SeaTac Imposes 6-Month Construction Ban",
-    "summary": "Neighborhoods press for air, noise, and traffic protections as a paused second terminal leaves capacity questions.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/seattle-tacoma-airport-expansion-plan-freeze-seatac-imposes-6-month-constrution-ban/",
-    "day": "2026-12-04",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796356856364-enhanced-1796374164872-golden_cropped.jpg"
-   },
-   {
-    "headline": "Manchester Airport partners with Accessible Parenting Network to elevate passenger experience",
-    "summary": "Actor Melissa Johns has helped lead an accessibility audit of Terminal 2 to identify barriers and inform improvements across key passenger touchpoints.",
-    "source": "Moodie Davitt Report",
-    "url": "https://moodiedavittreport.com/manchester-airport-partners-with-accessible-parenting-network-to-elevate-passenger-experience/?utm_source=rss&utm_medium=rss&utm_campaign=manchester-airport-partners-with-accessible-parenting-network-to-elevate-passenger-experience",
-    "day": "2026-12-04",
-    "img": null
-   },
-   {
-    "headline": "JFK’s new Terminal 6 embraces future ready technology",
-    "summary": "New York JFK’s newly opened Terminal 6 lets the airport use space more efficiently, gives its airline partners the flexibility to shape their service as demand changes through the day, and keeps passenger lines moving…",
-    "source": "Airport World",
-    "url": "https://airport-world.com/jfks-new-terminal-6-embraces-future-ready-technology/?utm_source=rss&utm_medium=rss&utm_campaign=jfks-new-terminal-6-embraces-future-ready-technology",
-    "day": "2026-12-04",
-    "img": null
-   },
-   {
-    "headline": "Airport Dimensions to expand lounge network in Peru",
-    "summary": "Aeropuertos del Perú (AdP) has awarded the exclusive operating rights for lounge services at 12 of its gateways to Airport Dimensions. The twelve airports covered by the contract are located at Tumbes, Talara, Piura…",
-    "source": "Airport World",
-    "url": "https://airport-world.com/airport-dimensions-to-expand-lounge-network-in-peru/?utm_source=rss&utm_medium=rss&utm_campaign=airport-dimensions-to-expand-lounge-network-in-peru",
-    "day": "2026-12-04",
-    "img": null
-   },
-   {
-    "headline": "Question time: Voice AI agents",
-    "summary": "Malte Kosub, co-founder and CEO of Parloa, considers the growing use of voice AI agents as part of the digital transformation of airports. Global airports are undergoing rapid digital transformation. With rising…",
-    "source": "Airport World",
-    "url": "https://airport-world.com/question-time/?utm_source=rss&utm_medium=rss&utm_campaign=question-time",
-    "day": "2026-12-04",
-    "img": null
-   },
-   {
-    "headline": "Airport Dimensions expands lounge network in Peru",
-    "summary": "Airport Dimensions has signed an agreement with Aeropuertos del Perú (AdP) for exclusive operating rights for lounge services at 12 regional airports in Peru. The airports are Tumbes, Talara, Piura, Chachapoyas…",
-    "source": "Passenger Terminal Today",
-    "url": "https://www.passengerterminaltoday.com/news/lounge/airport-dimensions-expands-lounge-network-in-peru.html",
-    "day": "2026-12-04",
-    "img": "https://www.passengerterminaltoday.com/wp-content/uploads/2026/12/dimensions-e1796380607635.jpg"
-   },
-   {
-    "headline": "Pittsburgh International to display T rex cast in new terminal’s pre-security area",
-    "summary": "The Tyrannosaurus rex cast on loan to Pittsburgh International Airport (PIT) will return to public display in the new terminal, with an official unveiling planned for December. The cast has been out of view for the past…",
-    "source": "Passenger Terminal Today",
-    "url": "https://www.passengerterminaltoday.com/news/displays-signage/pittsburgh-international-to-display-t-rex-cast-in-new-terminals-pre-security-area.html",
-    "day": "2026-12-04",
-    "img": "https://www.passengerterminaltoday.com/wp-content/uploads/2026/12/Tyrannosaurus-Rex-at-Pittsburgh-International-Airport-Mockup_1-e1796379571223.jpeg"
    }
   ],
   "fleet": [
+   {
+    "headline": "Boeing Sold Fewer Than 600 737-900s Despite Seats For Up To 220 Passengers",
+    "summary": "Why did the 737-900 not see the same delivery figures as other variants?",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/boeing-sold-fewer-600-737-900s-despite-seats-up-to-220-passengers/",
+    "day": "2026-12-16",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796995884048.jpg"
+   },
+   {
+    "headline": "Southwest Takes Delivery Of First Boeing 737 MAX 7 After 7-Year Wait",
+    "summary": "The MAX 7 is ready for its March 11 debut at Southwest.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/southwest-delivery-1st-boeing-737-max-7-7-year-wait/",
+    "day": "2026-12-16",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/07/5-5-degree-rule.jpg"
+   },
+   {
+    "headline": "Why Late Generation Embraer E175 Winglets Are Completely Different Compared To Early Models & The E170",
+    "summary": "Heavy US demand and strict regional fleet limits helped shape an upgrade whose most visible clue sits at each wingtip.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/why-late-generation-emberaer-e175-winglets-completely-different-early-models-e170/",
+    "day": "2026-12-16",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797096410611.png"
+   },
+   {
+    "headline": "Airbus To Grow US A350 Plant 50% To 12 Aircraft Monthly With $200M+ Investment",
+    "summary": "Airbus's Kinston, North Carolina site will add over 300,000 square feet and 300 jobs to feed its A350 ramp-up toward rate 12 by 2028.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/airbus-growus-a350-plant-50pc-12-aircraft-monthly-200m-investment/",
+    "day": "2026-12-15",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/airbus-a350-900.jpg"
+   },
+   {
+    "headline": "Nearly Half? The Percentage Regional Jets Fly Of All US Domestic Departures",
+    "summary": "Regional jets are vital for US aviation and connectivity across all states.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/percentage-regional-jets-fly-all-us-domestic-departures/",
+    "day": "2026-12-15",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796995911563.jpg"
+   },
+   {
+    "headline": "Balancing Backlogs and Launching Next-Generation Aircraft",
+    "summary": "By Andreas Spaeth • Contributing Writer December 15, 2026 Commercial aerospace has two big-picture challenges that must be balanced in the next decade-plus: Setting up new industrial systems to build long-awaited Next…",
+    "source": "Leeham News",
+    "url": "https://leehamnews.com/2026/12/15/balancing-backlogs-and-launching-next-generation-aircraft/",
+    "day": "2026-12-15",
+    "img": null
+   },
+   {
+    "headline": "Airbus Boosts U.S. Manufacturing Capacity to Support A350 Program",
+    "summary": "By Howard Hardee • Editor December 15, 2026 Airbus is expanding its manufacturing capabilities to support A350 production by investing some $200 million in its facility in Kinston, North Carolina. Expansion of the…",
+    "source": "Leeham News",
+    "url": "https://leehamnews.com/2026/12/15/airbus-boosts-u-s-manufacturing-capacity-to-support-a350-program/",
+    "day": "2026-12-15",
+    "img": null
+   },
    {
     "headline": "Why Did GE Have To Make The Boeing 777X's Engine Larger Than The One It Replaces?",
     "summary": "How the 777X's new engines make it a formidable competitor in the industry.",
@@ -2829,62 +2885,6 @@
     "url": "https://simpleflying.com/how-much-more-efficient-new-engines-are-compared-to-older-generations/",
     "day": "2026-12-05",
     "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/03/here-s-how-much-more-efficient-new-engines-are-compared-to-older-generations.jpg"
-   },
-   {
-    "headline": "Boeing's 737 MAX Assembly Lines Slowed By Quality Overhaul At Its Kansas Fuselage Plant",
-    "summary": "Fuselage quality checks and wing assembly delays are slowing Boeing's 737 MAX production ramp-up.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/boeing-737-max-production-slowed-spirit-aerosystems-wichita-quality/",
-    "day": "2026-12-05",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/boeing-737-max-fuselages-in-renton.jpg"
-   },
-   {
-    "headline": "Why Keeping Up With The Business Class Boom Creates Headaches For Airlines",
-    "summary": "Catering to business class passengers' expectations for novel and private business class products can became a headache, even if the demand is welcome",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/keeping-up-business-class-boom-creates-headaches-airlines/",
-    "day": "2026-12-05",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/business-class-seat.png"
-   },
-   {
-    "headline": "Here's What Pilots Notice First When Switching Between The Airbus A350 & Boeing 787 Cockpits",
-    "summary": "Comparing the flight decks of two of the world's most advanced widebody airliners.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/what-pilots-notice-when-switching-between-airbus-a350-boeing-787-cockpits/",
-    "day": "2026-12-04",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/here-s-what-pilots-notice-first-when-switching-between-the-airbus-a350-boeing-787-cockpits.jpg"
-   },
-   {
-    "headline": "The 1981 Decision That Forced Boeing To Rework The Cockpits Of 30 Early 767s",
-    "summary": "The tricky transition as three-seat cockpits phased out of commercial flying.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/1981-decision-forced-boeing-rework-cockpit-30-early-767s/",
-    "day": "2026-12-04",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/boeing-767-factory.png"
-   },
-   {
-    "headline": "Boeing days away from first 737 Max 7 delivery to Southwest",
-    "summary": "Caption: Southwest Airlines accounts for 84% of the orders for the 737 Max 7, according to ch-aviation. The shrunken Max 8 first flew in 2018 and has Boeing is expected to deliver the first 737 Max 7 to Southwest…",
-    "source": "The Air Current",
-    "url": "https://theaircurrent.com/aircraft-production/boeing-southwest-737-max-7-nearing-delivery/",
-    "day": "2026-12-04",
-    "img": "https://theaircurrent.com/wp-content/uploads/2024/05/southwest-boeing-737-max-7-rnt-flightline-2022.jpg"
-   },
-   {
-    "headline": "Double Trouble: 2 Atlas Air Boeing 747s Divert On The Same Day",
-    "summary": "The carrier is a leading operator of Boeing's quadjet.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/atlas-air-boeing-747-diversions-same-day/",
-    "day": "2026-12-04",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/atlas_air_n498mc_29-09-2024_cropped.jpg"
-   },
-   {
-    "headline": "What Pilots Actually Do In A Narrowbody Cockpit On An 8-Hour Transatlantic Flight",
-    "summary": "What it takes to get a single-aisle twinjet from one side of the 'pond' to the other.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/what-pilots-actually-do-narrowbody-cockpit-8-hour-transatlantic-flight/",
-    "day": "2026-12-04",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/airbus-a321xlr-cockpit.png"
    }
   ],
   "finance": [
@@ -3851,6 +3851,22 @@
   ],
   "bizav": [
    {
+    "headline": "5 NFL Teams With Luxurious Private Jets",
+    "summary": "These teams all have interesting transport solutions for away games.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/nfl-teams-with-luxurious-private-jets/",
+    "day": "2026-12-16",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/01/luxurious-2.jpg"
+   },
+   {
+    "headline": "Solairus Aviation expands California headquarters",
+    "summary": "Headquarters space for Solairus Aviation in Petaluma will grow by 28% giving it over 16,200 square feet, including workspace for guests The post Solairus Aviation expands California headquarters appeared first on…",
+    "source": "Private Jet Card Comparisons",
+    "url": "https://privatejetcardcomparisons.com/2026/12/15/solairus-aviation-expands-california-headquarters/",
+    "day": "2026-12-15",
+    "img": null
+   },
+   {
     "headline": "JSX adds Nantucket by-the-seat flights for Summer 2027",
     "summary": "Flights to Nantucket from Boston's Hanscom Field, Teterboro Airport in New Jersey, and Westchester County Airport start in June 2027 The post JSX adds Nantucket by-the-seat flights for Summer 2027 appeared first on…",
     "source": "Private Jet Card Comparisons",
@@ -4793,25 +4809,17 @@
     "url": "https://privatejetcardcomparisons.com/2026/11/17/jsx-announces-new-new-york-city-dallas-routes-to-launch-2027/",
     "day": "2026-11-17",
     "img": null
-   },
-   {
-    "headline": "Meet the manager: Steven Levesque, Infinity Aviation Group",
-    "summary": "The president and CEO of Infinity Aviation Group, on building a platform of FBOs without losing the local touch How did you come to your current role at Infinity Aviation [...] The post Meet the manager: Steven…",
-    "source": "Business Airport International",
-    "url": "https://www.businessairportinternational.com/features/meet-the-manager-steven-levesque-infinity-aviation-group.html",
-    "day": "2026-11-17",
-    "img": null
-   },
-   {
-    "headline": "The Gulf remains an active risk calculation",
-    "summary": "ASTORISK rates Iran at CRITICAL and Saudi Arabia at HIGH Active Hotspot. The Persian Gulf threat environment has not simply elevated — it has evolved, with Iranian proxy pressure and [...] The post The Gulf remains an…",
-    "source": "Business Airport International",
-    "url": "https://www.businessairportinternational.com/news/security-briefings/the-gulf-remains-an-active-risk-calculation.html",
-    "day": "2026-11-17",
-    "img": null
    }
   ],
   "policy": [
+   {
+    "headline": "El Al Boeing 787 strikes Delta Connection jet at JFK, injuring three",
+    "summary": "Three people suffered minor injuries when an El Al Boeing 787-9 struck a Delta Connection regional jet during… The post El Al Boeing 787 strikes Delta Connection jet at JFK, injuring three appeared first on AeroTime .",
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/el-al-boeing-787-delta-connection-crj900-jfk-collision",
+    "day": "2026-12-15",
+    "img": "https://www.aerotime.aero/images/2026/12/Recently-Saved-1-of-1-3-1-1200x675.jpeg"
+   },
    {
     "headline": "NTSB calls for standards reform after bird strike led to tragic helicopter crash",
     "summary": "The National Transportation Safety Board (NTSB) has called for reforms to certification standards after an investigation into a… The post NTSB calls for standards reform after bird strike led to tragic helicopter crash…",
@@ -5763,17 +5771,105 @@
     "url": "https://simpleflying.com/what-squawk-code-7700-actually-means/",
     "day": "2026-10-01",
     "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/06/pilots.avif"
-   },
-   {
-    "headline": "Two Elixir Aircraft pilots killed in crash at Rochefort air base",
-    "summary": "Two pilots employed by Elixir Aircraft were killed on October 1, 2026, when one of the French manufacturer’s… The post Two Elixir Aircraft pilots killed in crash at Rochefort air base appeared first on AeroTime .",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/elixir-aircraft-crash-rochefort-france-two-pilots-killed",
-    "day": "2026-10-01",
-    "img": "https://www.aerotime.aero/images/2025/03/IMG_9815-1-e1750415603863.JPG"
    }
   ],
   "defense": [
+   {
+    "headline": "Hegseth Announces Sweeping Expansion of Pentagon’s Drone Dominance Effort",
+    "summary": "The Pentagon is planning to focus its unmanned systems effort on eight different types of drones, Secretary of Defense Pete Hegseth told defense industry executives. The post Hegseth Announces Sweeping Expansion of…",
+    "source": "Air & Space Forces Mag",
+    "url": "https://www.airandspaceforces.com/hegseth-announces-sweeping-expansion-pentagons-drone-dominance-effort/",
+    "day": "2026-12-16",
+    "img": "https://www.airandspaceforces.com/app/uploads/2026/09/HegsethStateoftheForce-4-of-8-900x600.jpg"
+   },
+   {
+    "headline": "Trump backs F-35 sale to Turkey after S-400 pledge",
+    "summary": "US President Donald Trump promised Turkey quick delivery of Lockheed Martin F-35 fighter jets, a day after saying… The post Trump backs F-35 sale to Turkey after S-400 pledge appeared first on AeroTime .",
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/trump-turkey-f-35-sale-s-400-pledge",
+    "day": "2026-12-15",
+    "img": "https://www.aerotime.aero/images/2026/12/Recently-Saved-1-of-1-4-1-1200x675.jpeg"
+   },
+   {
+    "headline": "GE Aerospace to build $350M military engine plant in Ohio",
+    "summary": "GE Aerospace plans to invest nearly $350 million in a new factory in Ohio to build engines for… The post GE Aerospace to build $350M military engine plant in Ohio appeared first on AeroTime .",
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/ge-aerospace-ohio-military-engine-plant-350-million",
+    "day": "2026-12-15",
+    "img": "https://www.aerotime.aero/images/2026/12/Recently-Saved-1-of-1-2-1.jpeg"
+   },
+   {
+    "headline": "General Atomics revives MQ-9 Reaper production after Iran war losses",
+    "summary": "General Atomics Aeronautical Systems (GA-ASI) announced on December 15, 2026, that it is reopening its MQ-9A Reaper production… The post General Atomics revives MQ-9 Reaper production after Iran war losses appeared…",
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/general-atomics-mq-9-reaper-production-restart-iran",
+    "day": "2026-12-15",
+    "img": "https://www.aerotime.aero/images/2026/12/The-first-MQ-9A-Block-5-Reaper-manufactured-for-the-Royal-Netherlands-Air-Force-at-General-Atomics-facility-in-Poway-California-1200x675.webp"
+   },
+   {
+    "headline": "General Atomics Reopens MQ-9 Production Line After Reaper Losses Against Iran",
+    "summary": "General Atomics Aeronautical Systems is reopening its MQ-9A Reaper production line, following months of Air Force losses of the key drone in operations against Iran. The post General Atomics Reopens MQ-9 Production Line…",
+    "source": "Air & Space Forces Mag",
+    "url": "https://www.airandspaceforces.com/general-atomics-reopens-mq-9-production-line-after-reaper-losses-against-iran/",
+    "day": "2026-12-15",
+    "img": "https://www.airandspaceforces.com/app/uploads/2026/10/9898048-900x600.jpg"
+   },
+   {
+    "headline": "Air Force Wants Special Kit to Rescue C-130s Stuck in Mud",
+    "summary": "The Air Force wants to equip C-130 crews with a lightweight self-recovery system designed to free aircraft mired in the soft soil of expeditionary airstrips without the need for heavy equipment. The post Air Force Wants…",
+    "source": "Air & Space Forces Mag",
+    "url": "https://www.airandspaceforces.com/air-force-wants-de-bogging-kit-for-air-crew-recovery-of-c-130s/",
+    "day": "2026-12-15",
+    "img": "https://www.airandspaceforces.com/app/uploads/2024/08/240804-F-QE874-1128-900x600.jpeg"
+   },
+   {
+    "headline": "Air Force Seeks AI Agents to Unify Air and Missile Defense Data for AOCs",
+    "summary": "The Air Force is looking to commercial software and possible artificial intelligence agents to help it create a common picture for air and missile defense data as part of its larger push to create a next-generation air…",
+    "source": "Air & Space Forces Mag",
+    "url": "https://www.airandspaceforces.com/air-force-seeks-ai-agents-to-unify-air-and-missile-defense-data/",
+    "day": "2026-12-15",
+    "img": "https://www.airandspaceforces.com/app/uploads/2026/12/finger-pointing-900x600.jpg"
+   },
+   {
+    "headline": "DIU awards Hermeus $921 million for high-speed aircraft work",
+    "summary": "The contract modification brings the cumulative value of Hermeus’ contract ceiling to $1.15 billion, which the company says is the largest in the Defense Innovation Unit’s history.",
+    "source": "Breaking Defense",
+    "url": "https://breakingdefense.com/2026/12/diu-awards-hermeus-921-million-for-high-speed-aircraft-work/",
+    "day": "2026-12-15",
+    "img": null
+   },
+   {
+    "headline": "General Atomics reopens Reaper production, pushing back on DoD replacement plans",
+    "summary": "The company says the unusual move of restarting the MQ-9A Reaper’s production line can provide a path to a future “Block 10” version of the drone, which the firm argues would be a better investment than a budding DoD…",
+    "source": "Breaking Defense",
+    "url": "https://breakingdefense.com/2026/12/general-atomics-reopens-reaper-production-pushing-back-on-dod-replacement-plans/",
+    "day": "2026-12-15",
+    "img": null
+   },
+   {
+    "headline": "Hegseth announces 8 Drone Dominance pathways and product lines",
+    "summary": "“We started with small attack drones … but now we’re taking that same model across the joint force,” Hegseth told an audience outside of Washington today.",
+    "source": "Breaking Defense",
+    "url": "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/",
+    "day": "2026-12-15",
+    "img": null
+   },
+   {
+    "headline": "We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM Increment 4 After Its First HIMARS Launch",
+    "summary": "The missile is designed to double the range of the existing PrSM and give ground forces a greater ability to threaten ships across vast maritime theaters. The post We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM…",
+    "source": "The War Zone",
+    "url": "https://www.twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight",
+    "day": "2026-12-15",
+    "img": "https://www.twz.com/wp-content/uploads/2026/12/PRSM-INCREMENT-4.jpg?quality=85"
+   },
+   {
+    "headline": "Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge",
+    "summary": "If reports of a 441-pound warhead are accurate, the new variant more than doubles the baseline Geran-5’s payload. The post Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson…",
+    "source": "The War Zone",
+    "url": "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge",
+    "day": "2026-12-15",
+    "img": "https://www.twz.com/wp-content/uploads/2026/12/Geran-5K-Pelargonia.jpg?quality=85"
+   },
    {
     "headline": "Pentagon expands Hermeus program to develop high-speed military aircraft",
     "summary": "The Pentagon is expanding its high-speed military aircraft development program with US aerospace company Hermeus. Hermeus announced on… The post Pentagon expands Hermeus program to develop high-speed military aircraft…",
@@ -6637,102 +6733,6 @@
     "url": "https://www.aerotime.aero/articles/hanwha-safran-mbda-chunmoo-thundart-partnership",
     "day": "2026-12-08",
     "img": "https://www.aerotime.aero/images/2026/12/Hanwha-Aerospaces-K239-Chunmoo-multiple-launch-rocket-system-on-display-at-Eurosatory-2026.JPG"
-   },
-   {
-    "headline": "UK reveals RAF Typhoon shot down drone heading toward aircraft carrier in 2025",
-    "summary": "A Royal Air Force (RAF) Eurofighter Typhoon shot down a drone heading toward the aircraft carrier HMS Prince… The post UK reveals RAF Typhoon shot down drone heading toward aircraft carrier in 2025 appeared first on…",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/raf-typhoon-drone-shootdown-uk-aircraft-carrier",
-    "day": "2026-12-08",
-    "img": "https://www.aerotime.aero/images/2026/12/A-Royal-Air-Force-Eurofighter-Typhoon-in-flight-at-night-1200x675.png"
-   },
-   {
-    "headline": "Russia brings attack drone used against Ukraine to China’s Zhuhai airshow",
-    "summary": "Russia is exhibiting the export version of its Garpiya long-range attack drone abroad for the first time at… The post Russia brings attack drone used against Ukraine to China’s Zhuhai airshow appeared first on AeroTime .",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/russia-garpiya-attack-drone-china-zhuhai-ukraine",
-    "day": "2026-12-08",
-    "img": "https://www.aerotime.aero/images/2026/12/A-Russian-Garpiya-long-range-attack-drone-shortly-after-launch-1200x675.jpg"
-   },
-   {
-    "headline": "Leonardo wins Greek C-27J Spartan support and upgrade deal",
-    "summary": "Leonardo has signed a new follow-on support and avionics upgrade programme contract with Greece’s Ministry of National Defence and the General Directorate for Defence Investments and Armaments (GDDIA) to enhance the…",
-    "source": "AviTrader",
-    "url": "https://avitrader.com/2026/12/08/leonardo-wins-greek-c-27j-spartan-support-and-upgrade-deal/",
-    "day": "2026-12-08",
-    "img": null
-   },
-   {
-    "headline": "House Lawmakers Release CR Ahead of Shutdown Deadline, with No Money for Golden Dome",
-    "summary": "The House Appropriations Committee on Dec. 8 released its proposal for a three-month stopgap spending bill, looking to prevent a government shutdown but leaving most of the Pentagon’s fiscal 2027 budget request still…",
-    "source": "Air & Space Forces Mag",
-    "url": "https://www.airandspaceforces.com/house-lawmakers-cr-shutdown-deadline-no-money-golden-dome/",
-    "day": "2026-12-08",
-    "img": "https://www.airandspaceforces.com/app/uploads/2026/06/0525_US_Capitol_editorial-scaled-1-900x600.jpg"
-   },
-   {
-    "headline": "Army tests AI targeting system to down drones in CENTCOM",
-    "summary": "The “big lesson learned” from exercises is “there needs to be a way to try to automate drone defeat,” said Nolan White, an engineer at the Army’s C5ISR Center.",
-    "source": "Breaking Defense",
-    "url": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/",
-    "day": "2026-12-08",
-    "img": null
-   },
-   {
-    "headline": "Australia’s Hypersonic Missile Testing Push Accelerates On Multiple Fronts",
-    "summary": "Canberra has confirmed recent U.S.-Australian hypersonic cruise missile testing as domestic weapons production gathers pace. The post Australia’s Hypersonic Missile Testing Push Accelerates On Multiple Fronts appeared…",
-    "source": "The War Zone",
-    "url": "https://www.twz.com/air/australias-hypersonic-missile-testing-push-accelerates-on-multiple-fronts",
-    "day": "2026-12-08",
-    "img": "https://www.twz.com/wp-content/uploads/2026/12/AUSTRALIAN-HYPERSONIC-TEST-MISSILE.jpg?quality=85"
-   },
-   {
-    "headline": "China Tests Space Weapon for Missile Defense: ‘A Challenge We Must Answer’",
-    "summary": "China reportedly tried to shoot down a missile using an interceptor launched from a satellite during a recent test—a move Pentagon officials say lifts the “veil” on space-based weapons and space as a warfighting domain.…",
-    "source": "Air & Space Forces Mag",
-    "url": "https://www.airandspaceforces.com/china-space-weapons-test-missile-defense-dual-purpose/",
-    "day": "2026-12-08",
-    "img": "https://www.airandspaceforces.com/app/uploads/2026/12/9702342-1-scaled-900x600.jpg"
-   },
-   {
-    "headline": "AFAS Offers Free GED Program to Airmen and Guardians’ Spouses, Kids",
-    "summary": "Airmen and Guardian’s spouses and children trying to earn a General Educational Development, or GED, certificate can get academic and financial help through a new Air & Space Forces Aid Society program, according to a…",
-    "source": "Air & Space Forces Mag",
-    "url": "https://www.airandspaceforces.com/afas-free-ged-program-airmen-guardians-spouses-kids/",
-    "day": "2026-12-08",
-    "img": "https://www.airandspaceforces.com/app/uploads/2026/12/AFAS-Ed-Thomas.webp"
-   },
-   {
-    "headline": "X-BAT Vertical Takeoff Fighter Drone Nears First Flight",
-    "summary": "An innovative new drone, Shield AI's X-BAT, is nearing its first flight, the company says. The drone, a tailless flying wing powered by a jet engine, is an ambitious project the company says will deliver fighter-like…",
-    "source": "Air & Space Forces Mag",
-    "url": "https://www.airandspaceforces.com/x-bat-vertical-take-off-fighter-drone-nears-first-flight/",
-    "day": "2026-12-08",
-    "img": "https://www.airandspaceforces.com/app/uploads/2026/11/2026_Nov_3_XBAT_No_Flag_1-900x600.png"
-   },
-   {
-    "headline": "Royal Air Force Typhoon Shot Down a Houthi Drone Approaching HMS Prince of Wales",
-    "summary": "As part of a documentary series by Channel 4, footage has been released showing the engagement of a Houthi one-way attack drone by an RAF Typhoon FGR4 as it took part in the layered defences of HMS Prince of Wales in…",
-    "source": "The Aviationist",
-    "url": "https://theaviationist.com/2026/12/08/raf-typhoon-downs-houthi-drone/",
-    "day": "2026-12-07",
-    "img": "https://theaviationist.com/wp-content/uploads/2026/12/RAFTyphoonsShootDownHouthiDronePWLS.jpg"
-   },
-   {
-    "headline": "Royal Navy Formally Announces Plan to Fly YFQ-48 from Aircraft Carrier",
-    "summary": "The Royal Navy formally announced the launch of a program to test the YFQ-48 Talon Blue CCA aboard a Queen Elizabeth-class aircraft carrier in 2027, after an agreement was signed with Northrop Grumman in November. The…",
-    "source": "The Aviationist",
-    "url": "https://theaviationist.com/2026/12/07/royal-navy-yfq-48-project-vanquish/",
-    "day": "2026-12-07",
-    "img": "https://theaviationist.com/wp-content/uploads/2026/12/YFQ-48_Royal__Navy.jpg"
-   },
-   {
-    "headline": "Air Force Confirms Seven Firms Picked to Advance Reaper Replacement Design",
-    "summary": "The Air Force has selected seven companies to move forward on designing a low-cost, semi-autonomous drone to succeed the MQ-9A Reaper, the service confirmed Dec. 5. The post Air Force Confirms Seven Firms Picked to…",
-    "source": "Air & Space Forces Mag",
-    "url": "https://www.airandspaceforces.com/air-force-confirms-seven-firms-picked-to-advance-reaper-replacement-design/",
-    "day": "2026-12-07",
-    "img": "https://www.airandspaceforces.com/app/uploads/2025/06/9074442-900x600.jpg"
    }
   ],
   "others": []
