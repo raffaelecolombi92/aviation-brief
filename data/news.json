@@ -1,7 +1,23 @@
 {
- "generated": "2026-12-19T20:48+00:00",
+ "generated": "2026-12-19T23:41+00:00",
  "sections": {
   "network": [
+   {
+    "headline": "Delta Passenger Flushes Wedding Ring Down A320 Toilet, Leaving Pilots Unsure Of Policy",
+    "summary": "The crew contacted ground operations after the ring entered the A320’s vacuum-powered waste system, leaving its recovery uncertain.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/delta-passenger-wedding-ring-a320-toilet-pilots-policy/",
+    "day": "2026-12-19",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/delta-air-lines-airbus-a320-on-the-ground.jpg"
+   },
+   {
+    "headline": "How Much Cheaper Frontier Airlines Really Is Than Delta Once You Add Bag & Seat Fees",
+    "summary": "Low-cost airlines can get close to mainline carriers if you pay for baggage.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/how-much-cheaper-frontier-airlines-really-delta-add-bag-seat-fees/",
+    "day": "2026-12-19",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797095222184.png"
+   },
    {
     "headline": "Ryanair Expecting 1st Boeing 737 MAX 10 Delivery In January, CEO Says",
     "summary": "Ryanair has listed the aircraft on 50 summer routes from Stansted, alongside 37 from Dublin Airport.",
@@ -943,22 +959,6 @@
     "summary": "Published at 1300PCT / 2000GMT 15DEC26 Malaysia Airlines in the second quarter of 2027 is adjusting Kuala Lumpur – Paris Charles de Gaulle service. The routine seasonal service reductions will see the carrier operating…",
     "source": "AeroRoutes",
     "url": "https://www.aeroroutes.com/eng/261215-mh2q27cdg",
-    "day": "2026-12-15",
-    "img": null
-   },
-   {
-    "headline": "Starlux Further Expands Taipei – Prague Flights in NS27",
-    "summary": "Published at 1200PCT / 1900GMT 15DEC26 Starlux Airlines as of Tuesday 15DEC26 filed additional service changes on Taipei Taoyuan – Prague route during Northern summer 2027 season. Previously reported, the airline has…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261215-jxns27prg",
-    "day": "2026-12-15",
-    "img": null
-   },
-   {
-    "headline": "Eurowings NS27 Berlin – Baghdad Capacity Increases",
-    "summary": "Published at 1100PCT / 1800GMT 15DEC26 Eurowings in Northern summer 2027 season schedules capacity increase on its weekly Berlin – Baghdad route, where the airline plans 224-seater Airbus A321neo aircraft from 29MAR27…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261215-ewns27berbgw",
     "day": "2026-12-15",
     "img": null
    }
@@ -1927,6 +1927,22 @@
   ],
   "fleet": [
    {
+    "headline": "Boeing Painted \"Super Airbus\" On An Early 747 That It Could Never Do Now",
+    "summary": "Japan's 747-100SR helped JAL and ANA meet growing demand for domestic air travel, leaving a lasting mark on the country's aviation history.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/boeing-painted-super-airbus-early-747s-never-do-now/",
+    "day": "2026-12-19",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/super-airbus.png"
+   },
+   {
+    "headline": "How Much Bigger Is The Airbus A350 Than The Boeing 787 Dreamliner?",
+    "summary": "A side-by-side look at two of the top widebodies.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/airbus-a350-how-much-bigger-than-the-boeing-787-dreamliner/",
+    "day": "2026-12-19",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/11/bigger.jpg"
+   },
+   {
     "headline": "Here's How Much A Business Class Ticket On American Airlines' Boeing 787-9 Actually Costs In 2026",
     "summary": "The 787-9 is where American Airlines seeks to grow its business class presence worldwide, but prices for different route pairings range significantly",
     "source": "Simple Flying",
@@ -2869,22 +2885,6 @@
     "url": "https://simpleflying.com/airbus-selling-366-million-a350-1000-nearly-half-off-2026/",
     "day": "2026-12-08",
     "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/07/why-airbus-is-quietly-selling-its-366-million-a350-1000-for-nearly-half-off-in-2026.jpg"
-   },
-   {
-    "headline": "Why Pilots Sometimes Taxi Aircraft With Only 1 Engine On Before Takeoff",
-    "summary": "Some conditions allow pilots to taxi with a single engine to reduce fuel burn, although they commonly need to use both.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/why-pilots-sometimes-taxi-1-engine-before-takeoff/",
-    "day": "2026-12-08",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/aircraft-taxiing.jpg"
-   },
-   {
-    "headline": "Why Commercial Jets Often Don't Fly Faster Than 600 MPH At Cruising Altitude",
-    "summary": "Despite decades of technological advances, commercial jets rarely exceed 600 mph due to economic and aerodynamic constraints.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/why-commerical-jets-often-dont-fly-faster-600-mph-cruising-altitude/",
-    "day": "2026-12-08",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796425795783.png"
    }
   ],
   "finance": [
@@ -3851,6 +3851,14 @@
   ],
   "bizav": [
    {
+    "headline": "Fly Alliance sets recovery options, opt-in deadline, restart date",
+    "summary": "With over $30 million in prepaid jet card funds at risk, Fly Alliance has offered members several options as it hopes to restart operations The post Fly Alliance sets recovery options, opt-in deadline, restart date…",
+    "source": "Private Jet Card Comparisons",
+    "url": "https://privatejetcardcomparisons.com/2026/12/19/fly-alliance-sets-recovery-options-opt-in-deadline-restart-date/",
+    "day": "2026-12-19",
+    "img": null
+   },
+   {
     "headline": "NetJets’ owner Berkshire Hathaway ups Delta Air Lines stake again",
     "summary": "Delta Air Lines owns 36% of Wheels Up, the fourth-largest U.S. charter/fractional operator; Berkshire Hathaway owns #1 NetJets The post NetJets’ owner Berkshire Hathaway ups Delta Air Lines stake again appeared first on…",
     "source": "Private Jet Card Comparisons",
@@ -4801,14 +4809,6 @@
     "url": "https://simpleflying.com/how-much-does-it-cost-to-fly-a-private-jet-new-york-to-california-2026/",
     "day": "2026-11-23",
     "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/12/main-image-16_9-11-2.jpeg"
-   },
-   {
-    "headline": "JSX acquires bankrupt airline with plans to restart service",
-    "summary": "After quietly acquiring New Pacific Airlines in August, JSX has filed plans to use the Part 121 certificate to expand flights with more seats The post JSX acquires bankrupt airline with plans to restart service appeared…",
-    "source": "Private Jet Card Comparisons",
-    "url": "https://privatejetcardcomparisons.com/2026/11/21/jsx-acquires-bankrupt-airline-with-plans-to-restart-service/",
-    "day": "2026-11-21",
-    "img": null
    }
   ],
   "policy": [
