@@ -1,7 +1,23 @@
 {
- "generated": "2026-12-20T03:17+00:00",
+ "generated": "2026-12-20T11:29+00:00",
  "sections": {
   "network": [
+   {
+    "headline": "Emirates Is Spending $5 Billion To Fix A Business Class Mistake It Made A Decade Ago",
+    "summary": "Can Emirates bring itself back to the very top of global business class offerings? Its latest retrofit project aims to achieve just that.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/emirates-is-spending-5-billion-fix-business-mistake-decade-ago/",
+    "day": "2026-12-20",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/07/emirates-is-spending-5-billion-to-fix-a-business-class-mistake-it-made-a-decade-ago.jpg"
+   },
+   {
+    "headline": "The Pilot Mix-Up That Can Send Air Traffic Controllers Into Panic Over Flight Hijacking",
+    "summary": "A single transponder mistake can trigger fighter jet scrambles. Discover why squawk 7500 causes such a serious aviation security response.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/pilot-mix-up-send-air-traffic-controllers-panic-flight-hijacking/",
+    "day": "2026-12-20",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796419353105.png"
+   },
    {
     "headline": "Delta Passenger Flushes Wedding Ring Down A320 Toilet, Leaving Pilots Unsure Of Policy",
     "summary": "The crew contacted ground operations after the ring entered the A320’s vacuum-powered waste system, leaving its recovery uncertain.",
@@ -945,25 +961,33 @@
     "url": "https://www.aeroroutes.com/eng/261215-qf2h27cns",
     "day": "2026-12-15",
     "img": null
-   },
-   {
-    "headline": "Austrian Adds Seasonal Vienna – Perth From Dec 2027",
-    "summary": "Published at 1400PCT / 2100GMT 15DEC26 Austrian Airlines today (15DEC26) announced the launch of Vienna – Perth route, marking the carrier’s return to Australia since March 2007. From Vienna, the airline’s Boeing 787-9…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261215-osnw27per",
-    "day": "2026-12-15",
-    "img": null
-   },
-   {
-    "headline": "Malaysia Airlines 2Q27 Paris Service Reductions",
-    "summary": "Published at 1300PCT / 2000GMT 15DEC26 Malaysia Airlines in the second quarter of 2027 is adjusting Kuala Lumpur – Paris Charles de Gaulle service. The routine seasonal service reductions will see the carrier operating…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261215-mh2q27cdg",
-    "day": "2026-12-15",
-    "img": null
    }
   ],
   "airports": [
+   {
+    "headline": "Delta A321neo Diverts After Pilots Report Overspeed In Severe Turbulence Over The Atlantic",
+    "summary": "The pilots reported airspeed swings of 30 knots before deciding to turn back to the US.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/delta-airbus-a321neo-diverts-overspeed-severe-turbulence-atlantic/",
+    "day": "2026-12-20",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta-air-lines-airbus-a321neo-flying.jpg"
+   },
+   {
+    "headline": "The FAA Findings That Made It Decide To Ban Airbus A220 Takeoffs In Frozen Fog",
+    "summary": "A220 aircraft may not have experienced direct incidents, but the potential for catastrophe is too large to ignore.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/faa-findings-decide-ban-airbus-a220-takeoffs-frozen-fog/",
+    "day": "2026-12-20",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796218724647.jpg"
+   },
+   {
+    "headline": "New York-Bound Delta Airbus A330 Diverts To Dallas After Bleed Air Faults Hit Both Engines",
+    "summary": "Passengers continued to JFK on a replacement A330, arriving more than 11 hours after the scheduled time.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/delta-airbus-airbus-a330-diverts-dallas-bleed-air-faults-engines/",
+    "day": "2026-12-20",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta-air-lines-airbus-a330-300-aircraft-touching-down.jpg"
+   },
    {
     "headline": "Hawaiian Airlines Flight Forced To Return Over Passenger’s Arrest Warrant",
     "summary": "The return triggered passenger deplaning and a security check, and authorities later arrested the traveler.",
@@ -1899,33 +1923,33 @@
     "url": "https://airport-world.com/next-step-for-glasgow-airports-terminal-transformation-project/?utm_source=rss&utm_medium=rss&utm_campaign=next-step-for-glasgow-airports-terminal-transformation-project",
     "day": "2026-12-10",
     "img": null
-   },
-   {
-    "headline": "Busy December expected at Dubai International Airport",
-    "summary": "Dubai Airports expects seven million passengers to pass through Dubai International Airport (DXB) this December, with journeys starting or ending in Dubai forecast to account for up to 58% of traffic. Arrivals are…",
-    "source": "Airport World",
-    "url": "https://airport-world.com/busy-december-expected-at-dubai-international-airport/?utm_source=rss&utm_medium=rss&utm_campaign=busy-december-expected-at-dubai-international-airport",
-    "day": "2026-12-10",
-    "img": null
-   },
-   {
-    "headline": "New autonomous vehicle trials at London’s Heathrow Airport",
-    "summary": "The next phase of an airside logistics vehicle system, deploying autonomous robots, is underway at Heathrow Airport. The announcement was made today by DHL, Supply Chain, Oxa and Applied EV, which have launched the next…",
-    "source": "Airport World",
-    "url": "https://airport-world.com/new-autonomous-vehicle-trials-at-londons-heathrow-airport/?utm_source=rss&utm_medium=rss&utm_campaign=new-autonomous-vehicle-trials-at-londons-heathrow-airport",
-    "day": "2026-12-10",
-    "img": null
-   },
-   {
-    "headline": "The intelligent terminal",
-    "summary": "Operator, New Terminal One, is confident that visitors will experience a world-class journey at JFK’s new state-of-the-art passenger facility when it opens in the first quarter of 2027. When JFK’s New Terminal One…",
-    "source": "Airport World",
-    "url": "https://airport-world.com/the-intelligent-terminal/?utm_source=rss&utm_medium=rss&utm_campaign=the-intelligent-terminal",
-    "day": "2026-12-10",
-    "img": null
    }
   ],
   "fleet": [
+   {
+    "headline": "Why Does Embraer Say Its Auto Takeoff System Adds 350 Nautical Miles Without Burning Any Less Fuel?",
+    "summary": "Automating specific parts of the departure process has very real benefits, according to Embraer.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/why-embraer-say-auto-takeoff-system-adds-350-nautical-miles-without-burning-less-fuel/",
+    "day": "2026-12-20",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/embraer-e195-e2.jpg"
+   },
+   {
+    "headline": "Here’s How Much More Range The Boeing 787-9 Has Compared To The Airbus A330-900",
+    "summary": "Both aircraft are capable of flying long distances, but which comes out on top?",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/how-much-more-range-boeing-787-9-vs-the-airbus-a330neo/",
+    "day": "2026-12-20",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/12/range-2.jpg"
+   },
+   {
+    "headline": "Air Canada completes the Boeing Dreamliner pack with first 787-10 arrival",
+    "summary": "Air Canada has completed the Boeing Dreamliner pack with the arrival of its first 787-10, joining an exclusive… The post Air Canada completes the Boeing Dreamliner pack with first 787-10 arrival appeared first on…",
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/air-canada-boeing-dreamliner-first-787-10-arrival",
+    "day": "2026-12-20",
+    "img": "https://www.aerotime.aero/images/2026/12/Air-Canada-Boeing-787-10-Dreamliner-C-GAGC-1200x675.jpg"
+   },
    {
     "headline": "Boeing Painted \"Super Airbus\" On An Early 747 That It Could Never Do Now",
     "summary": "Japan's 747-100SR helped JAL and ANA meet growing demand for domestic air travel, leaving a lasting mark on the country's aviation history.",
@@ -2861,30 +2885,6 @@
     "url": "https://avitrader.com/2026/12/09/satair-adds-first-chinese-oem-to-aftermarket-network/",
     "day": "2026-12-09",
     "img": null
-   },
-   {
-    "headline": "GA Telesis wins Republic Airways landing gear contract",
-    "summary": "GA Telesis has signed a long-term agreement with Republic Airways to provide landing gear overhaul services for the US carrier’s Embraer E175 fleet through to December 31, 2032. The agreement marks another milestone in…",
-    "source": "AviTrader",
-    "url": "https://avitrader.com/2026/12/09/ga-telesis-wins-republic-airways-landing-gear-contract/",
-    "day": "2026-12-09",
-    "img": null
-   },
-   {
-    "headline": "The ecstasy and agony of building Airbus and Boeing jetliners: a story in two charts",
-    "summary": "Airbus and Boeing this week both reported their November 2026 shipments — 88 and 45, respectively. Heading into the final month of the year, these numbers tell a fascinating story about what lies ahead for both plane…",
-    "source": "The Air Current",
-    "url": "https://theaircurrent.com/feed/dispatches/the-ecstasy-and-agony-of-building-airbus-and-boeing-jetliners-a-story-in-two-charts/",
-    "day": "2026-12-08",
-    "img": "https://theaircurrent.com/wp-content/uploads/2026/12/airbus-a321xlr-fuselage-production-xfw-2026.jpg"
-   },
-   {
-    "headline": "Why Airbus Is Quietly Selling Its $366 Million A350-1000 For Nearly Half Off In 2026",
-    "summary": "A350s are half price? It's no flash sale; rather a common practice in aircraft purchasing where airlines negotiate well below the list price.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/airbus-selling-366-million-a350-1000-nearly-half-off-2026/",
-    "day": "2026-12-08",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/07/why-airbus-is-quietly-selling-its-366-million-a350-1000-for-nearly-half-off-in-2026.jpg"
    }
   ],
   "finance": [
@@ -3851,6 +3851,14 @@
   ],
   "bizav": [
    {
+    "headline": "Blade adds BladeOne by-the-seat flights to Aspen, intra-Florida",
+    "summary": "New BladeOne flights link Westchester County Airport in New York and Aspen, while Miami to Fort Lauderdale seaplane flights start in January The post Blade adds BladeOne by-the-seat flights to Aspen, intra-Florida…",
+    "source": "Private Jet Card Comparisons",
+    "url": "https://privatejetcardcomparisons.com/2026/12/19/blade-adds-bladeone-by-the-seat-flights-to-aspen-intra-florida/",
+    "day": "2026-12-20",
+    "img": null
+   },
+   {
     "headline": "Fly Alliance sets recovery options, opt-in deadline, restart date",
     "summary": "With over $30 million in prepaid jet card funds at risk, Fly Alliance has offered members several options as it hopes to restart operations The post Fly Alliance sets recovery options, opt-in deadline, restart date…",
     "source": "Private Jet Card Comparisons",
@@ -4801,14 +4809,6 @@
     "url": "https://www.businessairportinternational.com/news/app-jet-center-and-sheltair-to-merge-creating-23-location-fbo-network.html",
     "day": "2026-11-23",
     "img": null
-   },
-   {
-    "headline": "How Much Does It Cost To Fly A Private Jet From New York To California?",
-    "summary": "This is a busy corridor, with many options at the right price.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/how-much-does-it-cost-to-fly-a-private-jet-new-york-to-california-2026/",
-    "day": "2026-11-23",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/12/main-image-16_9-11-2.jpeg"
    }
   ],
   "policy": [
