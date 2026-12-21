@@ -1,7 +1,15 @@
 {
- "generated": "2026-12-20T20:59+00:00",
+ "generated": "2026-12-21T00:18+00:00",
  "sections": {
   "network": [
+   {
+    "headline": "Delta Criticized For Downgrading Honeymooners On 9-Hour Flight While Still Selling Premium Seats",
+    "summary": "An aircraft substitution cut available Comfort seats by 32, leaving the four travelers in standard economy.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/delta-air-lines-honeymoon-downgrade-9-hour-flight-selling-premium-seat/",
+    "day": "2026-12-20",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta-air-lines-airbus-a330-300.jpg"
+   },
    {
     "headline": "Air New Zealand's 17-Hour Flights Between Auckland & New York Can Go From Profitable To Unprofitable Overnight",
     "summary": "Air New Zealand's 787-9s fly one of the longest routes in the world, and economics are a major focus point.",
@@ -953,17 +961,25 @@
     "url": "https://www.aeroroutes.com/eng/261215-prfeb27dad",
     "day": "2026-12-16",
     "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "China Southern Adds A350 Guangzhou – Ho Chi Minh City Flights in 1Q27",
-    "summary": "Published at 2000PCT 15DEC26 / 0300GMT 16DEC26 China Southern in the first quarter of 2027 schedules Airbus A350-900 operations on Guangzhou – Ho Chi Minh City route. From 29JAN27 to 19FEB27 (except 05FEB27 – 07FEB27)…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261215-cz1q27sgn",
-    "day": "2026-12-16",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
    }
   ],
   "airports": [
+   {
+    "headline": "Delta Air Lines Resumes Flights Between Atlanta & Tel Aviv After 3-Year Pause",
+    "summary": "Delta has restored its Atlanta-Tel Aviv route with three weekly A350 flights, reopening a key US-Israel connection after three years.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/delta-airlines-resumes-flights-atlanta-tel-aviv-3-year-pause/",
+    "day": "2026-12-20",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2596736705_cropped.jpg"
+   },
+   {
+    "headline": "Airport Hospitality World: Southwest to build largest airline lounge in Americas at Denver; Aena launches Malaga-Costa del Sol tender",
+    "summary": "We bring you the latest lounge and hospitality services openings from around the world in our popular Airport Hospitality World title.",
+    "source": "Moodie Davitt Report",
+    "url": "https://moodiedavittreport.com/airport-hospitality-world-plaza-premium-group-and-desjardins-group-partner-on-montreal-lounge-qantas-to-unveil-new-sydney-facility/?utm_source=rss&utm_medium=rss&utm_campaign=airport-hospitality-world-plaza-premium-group-and-desjardins-group-partner-on-montreal-lounge-qantas-to-unveil-new-sydney-facility",
+    "day": "2026-12-20",
+    "img": null
+   },
    {
     "headline": "Breeze Airways' 8 Busiest Routes In 2026",
     "summary": "Most of Breeze's busiest routes are to Florida, but the busiest is an unlikely Utah and Orange County pairing.",
@@ -1907,25 +1923,17 @@
     "url": "https://simpleflying.com/air-new-zealand-flight-review-nz582-chc-akl/",
     "day": "2026-12-10",
     "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/air-new-zealand-airbus-a320neo-at-gate.jpeg"
-   },
-   {
-    "headline": "Air Canada Launches New 9-Hour Nonstop Route In 1 Week: See Map Now",
-    "summary": "Air Canada's newest Japanese route will be its shortest-ever Asian service, joining a rapidly evolving 23-route Asia-Pacific network.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/air-canada-launches-new-9-hour-route-in-1-week/",
-    "day": "2026-12-10",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/air_canada_dreamliner_1920x1080.jpg"
-   },
-   {
-    "headline": "American A321 Cleared For Takeoff 22 Seconds After Delta Jet Told To Cross Same JFK Runway",
-    "summary": "Quick thinking from the pilots prevented a direct conflict.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/american-a321-cleared-takeoff-22-seconds-delta-jfk-runway/",
-    "day": "2026-12-10",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/079-american-airlines-airbus-a321-_-wikipedia.jpg"
    }
   ],
   "fleet": [
+   {
+    "headline": "How Many Hours Can The Airbus A350-1000 Fly Without Refueling?",
+    "summary": "A titanic leap in aviation endurance, but at what cost to passengers and airlines?",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/how-many-hours-can-airbus-a350-1000-fly-without-refueling/",
+    "day": "2026-12-20",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/01/a350airbus.jpg"
+   },
    {
     "headline": "How Iran Defied Sanctions To Build A Secret Boeing Fleet",
     "summary": "Smuggling jetliners to Tehran.",
@@ -2875,14 +2883,6 @@
     "summary": "GA Telesis has signed a memorandum of understanding (MoU) with Boeing to explore third-party service solutions for used serviceable material (USM) programmes in China, as demand for aircraft parts grows in the country.…",
     "source": "AviTrader",
     "url": "https://avitrader.com/2026/12/10/ga-telesis-and-boeing-join-forces-on-china-parts-market/",
-    "day": "2026-12-10",
-    "img": null
-   },
-   {
-    "headline": "Bell 429 luxury interior wins FAA certification",
-    "summary": "Bell Textron has secured US Federal Aviation Administration (FAA) certification for its upgraded Bell 429 Designer Series interior, marking a milestone for the latest luxury cabin configuration. The upgraded interior…",
-    "source": "AviTrader",
-    "url": "https://avitrader.com/2026/12/10/bell-429-luxury-interior-wins-faa-certification/",
     "day": "2026-12-10",
     "img": null
    }
@@ -3851,6 +3851,14 @@
   ],
   "bizav": [
    {
+    "headline": "Real Jet sets Super Bowl, Masters hospitality for 2027",
+    "summary": "Real Jet sister events group Real will partner with Hollywood dining power player Craig Susser for Gridiron Club and Clubhouse activations The post Real Jet sets Super Bowl, Masters hospitality for 2027 appeared first…",
+    "source": "Private Jet Card Comparisons",
+    "url": "https://privatejetcardcomparisons.com/2026/12/20/real-jet-sets-super-bowl-masters-hospitality-for-2027/",
+    "day": "2026-12-20",
+    "img": null
+   },
+   {
     "headline": "Blade adds BladeOne by-the-seat flights to Aspen, intra-Florida",
     "summary": "New BladeOne flights link Westchester County Airport in New York and Aspen, while Miami to Fort Lauderdale seaplane flights start in January The post Blade adds BladeOne by-the-seat flights to Aspen, intra-Florida…",
     "source": "Private Jet Card Comparisons",
@@ -4801,17 +4809,17 @@
     "url": "https://www.businessairportinternational.com/news/netjets-becomes-official-private-aviation-provider-of-kitzbuhel-hahnenkamm-races.html",
     "day": "2026-11-23",
     "img": null
-   },
-   {
-    "headline": "APP Jet Center and Sheltair to merge, creating 23-location FBO network",
-    "summary": "APP Jet Center and Sheltair have agreed to combine their operations under the Sheltair brand, creating a 23-location FBO network across some of the busiest business aviation markets in the [...] The post APP Jet Center…",
-    "source": "Business Airport International",
-    "url": "https://www.businessairportinternational.com/news/app-jet-center-and-sheltair-to-merge-creating-23-location-fbo-network.html",
-    "day": "2026-11-23",
-    "img": null
    }
   ],
   "policy": [
+   {
+    "headline": "Delta Air Lines Pilots’ 20.5-Hour Duty Day Left 70 Minutes Until Timeout After Forced Fuel Stop",
+    "summary": "An alternate airport closure forced Delta's A350 to refuel in Tokyo, leaving its pilots with little time before their duty limit.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/delta-air-lines-pilots-20-5-hour-duty-day-70-minuted-timeout-forced-fuel-timeout/",
+    "day": "2026-12-20",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797785004199.jpg"
+   },
    {
     "headline": "FAA’s bid to fire LaGuardia controllers ends in 30-day suspensions instead",
     "summary": "Two air traffic controllers who left work early on the night of a fatal runway collision at New… The post FAA’s bid to fire LaGuardia controllers ends in 30-day suspensions instead appeared first on AeroTime .",
@@ -5763,17 +5771,17 @@
     "url": "https://runwaygirlnetwork.com/2026/10/delta-looks-to-extend-closed-captioning-to-seatback-live-tv/",
     "day": "2026-10-05",
     "img": "https://runwaygirlnetwork.com/wp-content/uploads/2025/09/Delta-Boeing-767-400ER-Image-Jason-Rabinowitz-18.jpeg"
-   },
-   {
-    "headline": "The 90-Inch Fan Rolls-Royce Thinks Will Break The CFM, Pratt & Whitney Narrowbody Duopoly",
-    "summary": "The next-era of air travel is still up for grabs.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/90-inch-fan-rolls-royce-thinks-break-cfm-pratt-whitney-narrowbody-duopoly/",
-    "day": "2026-10-04",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/09/90-inch-fan.png"
    }
   ],
   "defense": [
+   {
+    "headline": "Air Force One's MetLife Arrival Pass Got The Headlines, But The Return Pass Came 8 Minutes After Newark Takeoff",
+    "summary": "How Air Force One flyovers work, and how the US president travels.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/air-force-one-metlife-arrival-pass-headlines-return-pass-came-8-minutes-after-newark-takeoff/",
+    "day": "2026-12-20",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797264770267.jpg"
+   },
    {
     "headline": "Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)",
     "summary": "Much is unknown about what appears to be a mysterious new tactical jet, but there are some clear possibilities as to its intended use case. The post Is This Our First Glimpse Of A New Single-Engine Chinese Fighter?…",
@@ -6725,14 +6733,6 @@
     "url": "https://www.twz.com/sea/ohio-subs-e-6b-jets-move-to-new-navy-fleet-focused-entirely-on-nuclear-deterrence",
     "day": "2026-12-11",
     "img": "https://www.twz.com/wp-content/uploads/2024/06/navy-ssbn-doomsday-plane-show-of-force-norway.jpg?quality=85"
-   },
-   {
-    "headline": "Space Development Agency Will Close, But Its ‘Model’ Will Live On",
-    "summary": "The Space Development Agency will soon be dissolved, but Space Force leaders say the coming reorganization is a necessary step on the road to sweeping acquisition reforms. The post Space Development Agency Will Close…",
-    "source": "Air & Space Forces Mag",
-    "url": "https://www.airandspaceforces.com/space-development-agency-entity-model-space-force-acquisition/",
-    "day": "2026-12-11",
-    "img": "https://www.airandspaceforces.com/app/uploads/2026/12/55531287735_542f349589_o-900x600.jpg"
    }
   ],
   "others": []
