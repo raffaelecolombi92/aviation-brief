@@ -1,7 +1,23 @@
 {
- "generated": "2026-12-26T17:14+00:00",
+ "generated": "2026-12-26T21:17+00:00",
  "sections": {
   "network": [
+   {
+    "headline": "Do Ultra-Low-Cost Carriers Actually Make More Money Cramming Nearly 50 More Seats On Planes?",
+    "summary": "Why do low-cost carriers put so many seats inside their aircraft, and does it actually work?",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/ultra-low-cost-carriers-actually-make-more-money-cramming-50-more-seats-planes/",
+    "day": "2026-12-26",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/frontier-sl3710_2.jpg"
+   },
+   {
+    "headline": "United Express Bombardier CRJ200 Squawks Emergency & Diverts After 22,000-Foot Plunge",
+    "summary": "The CRJ-200 held near 7,700 feet for several minutes, with a mechanical inspection planned to help clarify the cause.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/united-express-bombardier-crj200-squawks-emergency-diverts-22000-foot-plunge/",
+    "day": "2026-12-26",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-airlines-crj200-taking-off-from-airport.jpg"
+   },
    {
     "headline": "What Flight Attendants First Notice About Passengers Flying In A Business Class Seat They Didn't Pay For",
     "summary": "Flight attendants can often spot a non-rev by the meal order first. Boarding, cabin eligibility, and how the passenger behaves once seated also help.",
@@ -945,25 +961,17 @@
     "url": "https://simpleflying.com/qantas-freed-up-boeing-787-9-7720-las-vegas-nonstop/",
     "day": "2026-12-22",
     "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797264792599.jpg"
-   },
-   {
-    "headline": "IndiGo Extra Mumbai – Dubai Service in Jan 2027",
-    "summary": "Published at 0200PCT / 0900GMT 22DEC26 Indian low-cost carrier IndiGo in January 2027 plans to increase service on Mumbai – Dubai route, with the addition of 4th daily flight. The additional schedule is currently…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261222-6ejan27bomdxb",
-    "day": "2026-12-22",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "Air Canada Adds Singapore Airlines Osaka Codeshare in 1Q27",
-    "summary": "Published at 0100PCT / 0800GMT 22DEC26 Air Canada in late-January 2027 plans to expand codeshare partnership with Singapore Airlines (SIA), covering the latter’s Singapore – Osaka Kansai route. Although schedule listing…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261222-acsqcodeshare",
-    "day": "2026-12-22",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
    }
   ],
   "airports": [
+   {
+    "headline": "United Airlines Passengers Stuck For 8 Hours After Extra Fuel Made Boeing 777 Too Heavy To Taxi",
+    "summary": "The return leg was also affected, with its scheduled Hong Kong departure pushed from late evening to the next morning.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/united-airlines-passengers-stuck-8-hours-extra-fuel-boeing-777-too-heavy-taxi/",
+    "day": "2026-12-26",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/ua-773-gemini-1.jpg"
+   },
    {
     "headline": "Allegiant Air Adds Only 1 \"New\" City For 2027: Here's The Catch For Flyers",
     "summary": "The routes in question will run seasonally in the summer.",
@@ -1915,17 +1923,25 @@
     "url": "https://simpleflying.com/united-airlines-crj450-debut/",
     "day": "2026-12-17",
     "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united_express_crj-200_n982sw_landing_at_san_francisco_january_2026-enhanced_cropped.jpg"
-   },
-   {
-    "headline": "Where to Catch Air France’s A318 Before It’s Gone",
-    "summary": "In this video, we'll use data from the Simple Flying Flight Tracker to explore where Air France's remaining Airbus A318s are flying, which airports offer the best spotting opportunities, and how you can track these…",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/video/where-to-catch-air-france-s-a318-before-it-s-gone/",
-    "day": "2026-12-17",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/102_lh_where-to-spot-air-france-airbus-a318_h_site-copy.jpg"
    }
   ],
   "fleet": [
+   {
+    "headline": "How Much Boeing Has Lost Building The 2 VC-25B Air Force One Jets",
+    "summary": "Boeing has lost over $3 billion on its $3.9 billion Air Force One contract. Why are the two VC-25B presidential jets years late and still unfinished?",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/how-much-boeing-lost-building-2-vc-25b-air-force-one-jets/",
+    "day": "2026-12-26",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798152928921.png"
+   },
+   {
+    "headline": "Why Boeing Hasn't Built A 787 Freighter While Airbus Develops The A350F",
+    "summary": "A business case doesn't yer exist for a 787 freighter, while the A350F plays in an entirely different market against Boeing's own 777-8F.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/why-boeing-hasnt-built-787-freighter-airbus-develops-a350f/",
+    "day": "2026-12-26",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a350f-msn700-first-flight-flight-crew-arrival_ai-pho-0459-kp-a350f-msn700-first-flight-flight-crew-arrival-026.jpg"
+   },
    {
     "headline": "Why The 737 MAX's Production Is Capped At 47 Jets Even Though Boeing Wants More",
     "summary": "Despite recent progress, the manufacturer still faces several hurdles before it can build more 737s.",
@@ -2869,22 +2885,6 @@
     "url": "https://avitrader.com/2026/12/15/ltts-pioneers-new-repair-for-rolls-royce-trent-engines/",
     "day": "2026-12-15",
     "img": null
-   },
-   {
-    "headline": "AviLease delivers first A321neo to Riyadh Air",
-    "summary": "AviLease has delivered the first of four Airbus A321neo aircraft it will lease to Riyadh Air, marking the Saudi carrier’s first addition of the narrow-body type to its fleet. The aircraft, delivered on December 11, is…",
-    "source": "AviTrader",
-    "url": "https://avitrader.com/2026/12/15/avilease-delivers-first-a321neo-to-riyadh-air/",
-    "day": "2026-12-15",
-    "img": null
-   },
-   {
-    "headline": "Boeing Secures 777X Vote Of Confidence As Asian Airline Commits To 5 777-8Fs",
-    "summary": "The carrier in question already flies Boeing widebodies in the form of converted 767s.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/my-freighter-boeing-777-8f-order/",
-    "day": "2026-12-14",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/boeing-777-8-freighter-golden_cropped.jpg"
    }
   ],
   "finance": [
