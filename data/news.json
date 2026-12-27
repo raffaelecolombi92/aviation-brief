@@ -1,7 +1,15 @@
 {
- "generated": "2026-12-26T21:17+00:00",
+ "generated": "2026-12-27T03:55+00:00",
  "sections": {
   "network": [
+   {
+    "headline": "How Much Southwest Airlines' New 34-36-Inch Assigned Seats Cost On A Typical Flight",
+    "summary": "Its new Extra Legroom seats can cost $100 extra per segment, or they can be complimentary depending on status, fare, and flight.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/how-much-southwest-airlines-new-34-36-inch-assigned-seats-costs-typical-flight/",
+    "day": "2026-12-26",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/new-southwest-cabin-and-seating.png"
+   },
    {
     "headline": "Do Ultra-Low-Cost Carriers Actually Make More Money Cramming Nearly 50 More Seats On Planes?",
     "summary": "Why do low-cost carriers put so many seats inside their aircraft, and does it actually work?",
@@ -953,17 +961,33 @@
     "url": "https://www.aeroroutes.com/eng/261222-aidec26amddxb",
     "day": "2026-12-22",
     "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "How Qantas Freed Up A Boeing 787-9 For Its 7,720-Mile Nonstop Las Vegas Flights",
-    "summary": "The network changes that made the Dreamliner available for this unexpected route, and why the service may work.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/qantas-freed-up-boeing-787-9-7720-las-vegas-nonstop/",
-    "day": "2026-12-22",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797264792599.jpg"
    }
   ],
   "airports": [
+   {
+    "headline": "\"You're Last\": Air France Boeing 777 Misses 9 ATC Calls, Loses Takeoff Clearance In Miami",
+    "summary": "The crew was on the wrong frequency when Miami Tower canceled clearance for departure.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/air-france-boeing-777-loses-takeoff-clearance-miami-missed-atc-calls/",
+    "day": "2026-12-27",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/air-france-boeing-777-300er-leaving-tel-aviv.jpg"
+   },
+   {
+    "headline": "Goodbye Boeing 747 & 767: Paris Charles de Gaulle To Ban Its Noisiest Jets Completely In 6 Years",
+    "summary": "Some older 747s and 767s could be shut out by 2033, with cargo airlines likely to feel the biggest impact.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/paris-charles-de-gaulle-ban-noisiest-jets-completely-6-years/",
+    "day": "2026-12-26",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/n835mh_at_str_cropped.jpg"
+   },
+   {
+    "headline": "Delta Air Lines’ Sole Detroit Hub Caterer Facing FDA Warning Over Recurring Listeria Since 2024",
+    "summary": "The airline began a 10-year contract with the inflight meal company in 2021.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/delta-air-lines-sole-detroit-hub-caterer-facing-fda-warning-recurring-listeria-2024/",
+    "day": "2026-12-26",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta-air-lines-leaving-detroit-dtw.jpg"
+   },
    {
     "headline": "United Airlines Passengers Stuck For 8 Hours After Extra Fuel Made Boeing 777 Too Heavy To Taxi",
     "summary": "The return leg was also affected, with its scheduled Hong Kong departure pushed from late evening to the next morning.",
@@ -1899,33 +1923,25 @@
     "url": "https://simpleflying.com/jetblue-drops-12-international-routes/",
     "day": "2026-12-17",
     "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/072524_airfield_jetblue-097-1.jpg"
-   },
-   {
-    "headline": "Why The Challenges Seattle-Tacoma Airport's Expansion Is Facing Echo Runway Headwinds From Over 2 Decades Ago",
-    "summary": "Inside the struggle to make SeaTac bigger and better while being a good neighbor.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/why-chalenges-seattle-tacoma-airports-expansion-facing-echo-runway-headwinds-2-decades-ago/",
-    "day": "2026-12-17",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797096907334.png"
-   },
-   {
-    "headline": "British Airways Kicks Off 1st-Ever Heathrow Flights To This Sun-Soaked Island",
-    "summary": "The airline transferred the route from London Gatwick Airport.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/british-airways-kicks-off-1st-flight-to-this-sun-soaked-island/",
-    "day": "2026-12-17",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/simpleflying-airbus-a320neo-british-airways_cropped-1.jpg"
-   },
-   {
-    "headline": "1 Day To Go: United Airlines Prepares For Premium-Heavy CRJ450 Debut On Regional Routes",
-    "summary": "Passengers flying to and from Chicago are about to see a noticeable improvement on certain feeder services.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/united-airlines-crj450-debut/",
-    "day": "2026-12-17",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united_express_crj-200_n982sw_landing_at_san_francisco_january_2026-enhanced_cropped.jpg"
    }
   ],
   "fleet": [
+   {
+    "headline": "The Aircraft Set To Replace The Iconic Boeing 767",
+    "summary": "The Boeing 767 has had a long career of 43 years, but someday soon it will be retired. Will the Airbus A330 make a good replacement for airlines?",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/the-aircraft-set-to-replace-the-iconic-boeing-767/",
+    "day": "2026-12-27",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/10/the-aircraft-set-to-replace-the-iconic-boeing-767.jpg"
+   },
+   {
+    "headline": "Could Hackers Really Take Control Of A Commercial Flight? What The Cockpit Systems Actually Connect To",
+    "summary": "Jets split flight controls from cabin networks, and no one has publicly taken over an airliner, but GPS spoofing is now a growing real-world risk.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/could-hackers-take-control-commercial-flight/",
+    "day": "2026-12-27",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/commercial-airiner-hacked.png"
+   },
    {
     "headline": "How Much Boeing Has Lost Building The 2 VC-25B Air Force One Jets",
     "summary": "Boeing has lost over $3 billion on its $3.9 billion Air Force One contract. Why are the two VC-25B presidential jets years late and still unfinished?",
@@ -2867,22 +2883,6 @@
     "summary": "RECARO Aircraft Seating (RECARO) has equipped Air India’s first Airbus A350-1000 with seating across business, premium-economy and economy class, marking the first aircraft of the type to arrive in India. The delivery…",
     "source": "AviTrader",
     "url": "https://avitrader.com/2026/12/15/recaro-fits-air-indias-first-a350-1000/",
-    "day": "2026-12-15",
-    "img": null
-   },
-   {
-    "headline": "Vietnam Airlines orders LEAP engines for 69 Boeing 737 MAX",
-    "summary": "Vietnam Airlines has signed an agreement with CFM International for LEAP-1B engines to power 69 Boeing 737 MAX aircraft, comprising 50 purchased and 19 leased aircraft. The agreement was announced at a ceremony attended…",
-    "source": "AviTrader",
-    "url": "https://avitrader.com/2026/12/15/vietnam-airlines-orders-leap-engines-for-69-boeing-737-max/",
-    "day": "2026-12-15",
-    "img": null
-   },
-   {
-    "headline": "LTTS pioneers new repair for Rolls-Royce Trent engines",
-    "summary": "Lufthansa Technik Turbine Shannon (LTTS) and Rolls-Royce have developed a new repair process for seal segments used in Trent aircraft engines, allowing components that would normally be discarded once worn to be…",
-    "source": "AviTrader",
-    "url": "https://avitrader.com/2026/12/15/ltts-pioneers-new-repair-for-rolls-royce-trent-engines/",
     "day": "2026-12-15",
     "img": null
    }
@@ -5775,6 +5775,14 @@
   ],
   "defense": [
    {
+    "headline": "Nearly Half Of F-22 Maintenance Time Goes On Stealth Coatings & Langley Is Adding A Low-Observable Repair Facility",
+    "summary": "Time has somewhat caught up to the US Air Force’s maiden stealth fighter.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/nearly-half-f-22-maintenance-time-stealth-coatings-langley-adding-low-observable-repair-facility/",
+    "day": "2026-12-27",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/lockheed-martin-f-22-raptor-on-ground.jpg"
+   },
+   {
     "headline": "Air Force One Can Refuel In Midair But The VC-25B Will Not",
     "summary": "Why the next-gen AF1 is cutting a core capability to save cash.",
     "source": "Simple Flying",
@@ -6725,14 +6733,6 @@
     "url": "https://www.aerotime.aero/articles/germany-observes-french-nuclear-strike-exercise-poker",
     "day": "2026-12-16",
     "img": "https://www.aerotime.aero/images/2025/03/French-Dassault-Rafale-fighter-jet-armed-with-ASMPA-nuclear-missile.jpg"
-   },
-   {
-    "headline": "Romanian F-16 shoots down weather balloon after it crosses nearly entire country",
-    "summary": "A Romanian Air Force F-16 shot down a weather balloon with a missile on December 15, 2026, after… The post Romanian F-16 shoots down weather balloon after it crosses nearly entire country appeared first on AeroTime .",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/romanian-f-16-shoots-down-weather-balloon",
-    "day": "2026-12-16",
-    "img": "https://www.aerotime.aero/images/2026/12/romanian-air-force-f-16-1200x675.jpg"
    }
   ],
   "others": []
