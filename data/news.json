@@ -1,7 +1,79 @@
 {
- "generated": "2026-12-29T21:41+00:00",
+ "generated": "2026-12-30T04:38+00:00",
  "sections": {
   "network": [
+   {
+    "headline": "American Airlines Boeing 737 stranded in Cuba after US military strikes",
+    "summary": "An American Airlines Boeing 737-800 has been stranded at an airport in Cuba following US military strikes against… The post American Airlines Boeing 737 stranded in Cuba after US military strikes appeared first on…",
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/american-airlines-boeing-737-stranded-cuba-us-strikes",
+    "day": "2026-12-30",
+    "img": "https://www.aerotime.aero/images/american_airlines_boeing_737_max_grounded_at_raleight_airport_rdu.jpg"
+   },
+   {
+    "headline": "Air Canada Extends rouge A320 Service to 08JAN27",
+    "summary": "Published at 2100PCT 29DEC26 / 0400GMT 30DEC26 Air Canada in recent schedule update extended rouge Airbus A320 operation to 08JAN27, instead of 04JAN27. Between 05JAN27 and 08JAN27, rouge A320 is scheduled on following…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261229-acjan27rv",
+    "day": "2026-12-30",
+    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
+   },
+   {
+    "headline": "Slate Aviation Adds Aspen Flights in Feb/Mar 2027",
+    "summary": "Published at 2000PCT 29DEC26 / 0300GMT 30DEC26 US-based private carrier Slate Aviation earlier in mid-December 2026 announced new scheduled service launch to Aspen, on board Falcon 2000LX aircraft featuring Starlink…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261229-slatefeb27ase",
+    "day": "2026-12-30",
+    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
+   },
+   {
+    "headline": "JSX NS27 Nantucket Seasonal Operations",
+    "summary": "Published at 1900PCT 29DEC26 / 0200GMT 30DEC26 JSX during Northern summer 2027 season is operating seasonal service to Nantucket , with 3 routes scheduled. Planned operation as follows. Boston Hanscom Field (Bedford) –…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261229-xens27ack",
+    "day": "2026-12-30",
+    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
+   },
+   {
+    "headline": "JSX Moves Dallas – New York Launch to April 2027",
+    "summary": "Published at 1800PCT 29DEC26 / 0100GMT 30DEC26 JSX recently revised planned service launch on Dallas Love Field – New York City route, operated by ERJ145 aircraft. Initially scheduled from 17FEB27, the airline now…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261229-xens27dalnyc",
+    "day": "2026-12-30",
+    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
+   },
+   {
+    "headline": "United 2Q27 Washington Dulles Domestic Network Additions",
+    "summary": "Published at 1701PCT 29DEC26 / 0001GMT 30DEC26 United in the second half of December 2026 filed domestic network additions at Washington Dulles, where it adds 4 routes in the second quarter of 2027. Washington Dulles –…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261229-ua2q27iad",
+    "day": "2026-12-30",
+    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
+   },
+   {
+    "headline": "Miami-Bound Air France Boeing 777 Intercepted By US F-16 Fighters After Reported “Security Incident”",
+    "summary": "A reported security threat prompted a Miami ground stop, fighter escort claims, and extensive screening after the Boeing 777 landed.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/miami-air-france-boeing-777-intercepted-us-f-16-fighters-security-incident/",
+    "day": "2026-12-29",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/05/054-air-france-boeing-777-ronen-fefer-_-shutterstock.jpg"
+   },
+   {
+    "headline": "American Resumes Phoenix – Vancouver in NS27",
+    "summary": "Published at 1600PCT / 2300GMT 29DEC26 American Airlines during Northern summer 2027 season plans to resume Phoenix – Vancouver route, as the carrier schedules 1 daily flight from 27MAY27. Last served until February…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261229-aans27phxyvr",
+    "day": "2026-12-29",
+    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
+   },
+   {
+    "headline": "American Sep 2027 Boeing 777-300ER Dallas – Dublin Operations",
+    "summary": "Published at 1500PCT / 2200GMT 29DEC26 American Airlines in September 2027 schedules limited time Boeing 777-300ER service on Dallas/Ft. Worth – Dublin route. From Dallas, the -300ER will replace -200ER from 08SEP27 to…",
+    "source": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261229-aasep27dub",
+    "day": "2026-12-29",
+    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
+   },
    {
     "headline": "How The Airline That Invented Lie-Flat Seats Continues To Innovate In Luxury Travel",
     "summary": "The lie-flat seats in most business classes once only existed on British Airways, the pioneer of this concept. Even today, the airline is innovating",
@@ -889,78 +961,6 @@
     "url": "https://simpleflying.com/why-eu-bans-100-airlines-flying-european-airspace/",
     "day": "2026-12-24",
     "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797667948406.png"
-   },
-   {
-    "headline": "Air India plans to double its international services out of Mumbai",
-    "summary": "Air India is planning a major expansion in Mumbai (BOM) in 2027, with the aim of making the… The post Air India plans to double its international services out of Mumbai appeared first on AeroTime .",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/air-india-plans-to-double-its-international-services-out-of-mumbai",
-    "day": "2026-12-24",
-    "img": "https://www.aerotime.aero/images/2026/08/Air-India-Boeing-787-9-VT-AWC.jpg"
-   },
-   {
-    "headline": "Airline News Recap December 24 2026",
-    "summary": "",
-    "source": "World Airline News",
-    "url": "https://worldairlinenews.com/2026/12/24/airline-news-recap-december-24-2026/",
-    "day": "2026-12-24",
-    "img": "http://img.youtube.com/vi/sMxaaIc7H2Y/0.jpg"
-   },
-   {
-    "headline": "Today’s Latest Airline News from Airline News Daily (December 24, 2026)",
-    "summary": "ITA Airways repays €90 million SACE loan ahead of schedule Bamboo Airways grounded, seeking debt waiver and new investor Norse Atlantic UK lost $56.1 million in the first 10 months of 2026 Ryanair to cancel all Oslo…",
-    "source": "World Airline News",
-    "url": "https://worldairlinenews.com/2026/12/24/todays-latest-airline-news-from-airline-news-daily-december-24-2026/",
-    "day": "2026-12-24",
-    "img": "https://i0.wp.com/worldairlinenews.com/wp-content/uploads/2026/12/Norse20787-920LN-FNC2028212928Grd2920LAX2028BDC29284629-X2.jpg?fit=1200%2C800&ssl=1"
-   },
-   {
-    "headline": "December 24, 1968: Allegheny Flight AL736 Crashes Short of White Plains on Christmas Eve",
-    "summary": "Photo: 12.24.1968: Allegheny Airlines (1st) Convair 580 N5806 (msn 168) HPN (Richard Vandervord). Allegheny Airlines flight AL736 was operating a multi-stop service from Detroit to Washington, D.C., with intermediate…",
-    "source": "World Airline News",
-    "url": "https://worldairlinenews.com/2026/12/24/december-24-1968-allegheny-flight-al736-crashes-short-of-white-plains-on-christmas-eve/",
-    "day": "2026-12-24",
-    "img": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC93b3JsZGFpcmxpbmVuZXdzLmNvbVwvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNVwvMDJcL2ltYWdlLmpwZz9maXQ9OTYwJTJDOTYwJnNzbD0xIiwidHh0IjoiV29ybGQgQWlybGluZSBOZXdzIiwidGVtcGxhdGUiOiJlZGdlIiwiZm9udCI6IiIsImJsb2dfaWQiOjY3MTI0NTN9.AZQQI63TBpVK5odFPCB2hTjNY5gjsyJc2Ln9OkpBgd0MQ"
-   },
-   {
-    "headline": "Nonstop Passenger Flights Departs in 2027 Lands in 2026",
-    "summary": "Published at 1100PCT / 1800GMT 24DEC26 Based on published schedule in the OAG as well as airline websites as of 20DEC26, a total of 19 passenger flights are scheduled to “travel back in time”, with published schedule to…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261224-2627flights",
-    "day": "2026-12-24",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "LEAV Aviation NS27 Syria Initial Service Changes – 24DEC26",
-    "summary": "Published at 1030PCT / 1730GMT 24DEC26 German carrier LEAV Aviation during Northern summer 2027 season schedules initial service changes to Syria. As of 24DEC26, planned operations as follows. Dusseldorf – Aleppo eff…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261224-kkns27sy",
-    "day": "2026-12-24",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "LEAV Aviation NW26 Syria Service Changes – 24DEC26",
-    "summary": "Published at 1000PCT / 1700GMT 24DEC26 German carrier LEAV Aviation in recent weeks further adjusted planned service to Syria during Northern winter 2026/27 season. Recent adjustments previously not covered on…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261224-kknw26sy",
-    "day": "2026-12-24",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "Mahan Air NW26 East Asia Service Changes – 24DEC26",
-    "summary": "Published at 0900PCT / 1600GMT 24DEC26 Iranian carrier Mahan Air in recent weeks filed service changes to East Asia for Northern winter 2026/27 season, which includes service suspension to Thailand. Tehran Imam Khomeini…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261224-w5nw26ea",
-    "day": "2026-12-24",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "Turkish Airlines 1Q28 Montreal Aircraft Changes",
-    "summary": "Published at 0830PCT / 1530GMT 24DEC26 Turkish Airlines in the first quarter of 2028 schedules aircraft changes on Istanbul – Montreal route. From 10JAN28, this route to be operated by Airbus A350-900, instead of 787-9.…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261224-tk1q28yul",
-    "day": "2026-12-24",
-    "img": null
    }
   ],
   "airports": [
@@ -1927,6 +1927,38 @@
   ],
   "fleet": [
    {
+    "headline": "40 Boeing 757-200s Face Mandatory FAA Inspections Over Cracks That Could Cause Wing Separation",
+    "summary": "The new directive could affect United Airlines' entire Boeing 757-200 fleet as the carrier begins introducing its replacement.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/40-boeing-757-200-mandatory-faa-inspections-cracks-wing-separation/",
+    "day": "2026-12-29",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_4251628597-2-9e201ccd37580561f79d5171c110e481.jpg"
+   },
+   {
+    "headline": "Why The GE9X’s Fan Diameter Is Such A Breakthrough For Aviation",
+    "summary": "Why The GE9X’s Fan Diameter Is Such A Breakthrough For Aviation",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/ge9x-fan-diameter-breakthrough/",
+    "day": "2026-12-29",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/05/ge9x.jpg"
+   },
+   {
+    "headline": "FAA Lifts Most Of Its Cuba Flight Ban, But Eastern Cuba Stays Off-Limits Until Wednesday",
+    "summary": "US airlines can fly through Havana's airspace again, but eastern Cuba stays closed and an American 737 has been stuck at Santa Clara for four days.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/faa-lifts-cuba-flight-ban-eastern-cuba-off-limits/",
+    "day": "2026-12-29",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american_boeing_737-800_n990an_bwi_md1_cropped-3b0f48d594e44933dd051ef038833bf9.jpg"
+   },
+   {
+    "headline": "The Boeing 777 Was The 1st Jetliner Designed Entirely On Computer",
+    "summary": "How Boeing's big twinjet upended the aviation industry before it even left the drawing board.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/boeing-777-1st-jetliner-designed-entirely-computer/",
+    "day": "2026-12-29",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798153313730.png"
+   },
+   {
     "headline": "How Much Fuel Does The Iconic Airbus A380 Actually Hold In Its Wings?",
     "summary": "The A380 has the highest fuel capacity in its wings of any aircraft flying today, giving the massive jet an impressive range.",
     "source": "Simple Flying",
@@ -2851,38 +2883,6 @@
     "summary": "By Howard Hardee • Editor December 16, 2026 When Kelly Orberg took over as Boeing's chief executive in August 2024, he emphasized that the company's operational and financial recovery would not be linear. Setbacks were…",
     "source": "Leeham News",
     "url": "https://leehamnews.com/2026/12/16/industry-holds-breath-on-boeings-777x-certification-timeline/",
-    "day": "2026-12-16",
-    "img": null
-   },
-   {
-    "headline": "Canadian safety watchdog flags automation concerns after unexpected A220 double engine shutdown",
-    "summary": "Air safety reporting by The Air Current is provided without a subscription as a public service. Subscribe to gain full access to all our scoops, in-depth reporting and analyses. Canada’s Transportation Safety Board…",
-    "source": "The Air Current",
-    "url": "https://theaircurrent.com/feed/dispatches/canadian-safety-watchdog-flags-automation-concerns-unexpected-a220-double-engine-shutdown/",
-    "day": "2026-12-16",
-    "img": "https://theaircurrent.com/wp-content/uploads/2026/12/pratt-whitney-pw1500g-b61af8e4-c5d8-4e23-b60e-df2f14e15343.jpg"
-   },
-   {
-    "headline": "Airbus begins US facility expansion in pursuit of 12-per-month A350 build rate",
-    "summary": "Airbus is expanding operations at the former Spirit AeroSystems facility in Kinston, North Carolina, as the European planemaker… The post Airbus begins US facility expansion in pursuit of 12-per-month A350 build rate…",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/airbus-begins-us-facility-expansion-in-pursuit-of-12-per-month-a350-build-rate",
-    "day": "2026-12-16",
-    "img": "https://www.aerotime.aero/images/Airbus-A350-in-its-test-livery-flying-at-the-Paris-Air-Show-2019.jpg"
-   },
-   {
-    "headline": "Boeing finally delivers first 737-7 to Southwest, 4,232 days after joint launch",
-    "summary": "After first officially announcing the joint launch of the 737 MAX 7 on May 15, 2013, Boeing has… The post Boeing finally delivers first 737-7 to Southwest, 4,232 days after joint launch appeared first on AeroTime .",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/boeing-delivers-first-737-7-max-southwest-airlines-delay",
-    "day": "2026-12-16",
-    "img": "https://www.aerotime.aero/images/2026/12/Southwest-Airlines-Boeing-737-7-delivery-1200x675.jpg"
-   },
-   {
-    "headline": "Airborne Capital completes sale of 19-engine portfolio",
-    "summary": "Airborne Capital has completed the sale of a portfolio of 19 commercial jet engines on behalf of the Sunbird Engine Finance (Sunbird) 2020-1 asset-backed securities (ABS) transaction, following its appointment as…",
-    "source": "AviTrader",
-    "url": "https://avitrader.com/2026/12/16/airborne-capital-completes-sale-of-19-engine-portfolio/",
     "day": "2026-12-16",
     "img": null
    }
@@ -4813,6 +4813,14 @@
   ],
   "policy": [
    {
+    "headline": "FAA orders Boeing 757 wing inspections after multiple reports of cracks",
+    "summary": "The Federal Aviation Administration (FAA) has ordered inspections of certain Boeing 757-200 airliners after receiving 13 reports of… The post FAA orders Boeing 757 wing inspections after multiple reports of cracks…",
+    "source": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/faa-boeing-757-wing-cracks-inspections-winglets",
+    "day": "2026-12-30",
+    "img": "https://www.aerotime.aero/images/UA1-3.jpg"
+   },
+   {
     "headline": "Munich Airport and other German hubs offer dogs refuge from New Year’s fireworks",
     "summary": "Munich Airport (MUC) is inviting dog owners to spend New Year’s Eve in its terminals, offering pets a… The post Munich Airport and other German hubs offer dogs refuge from New Year’s fireworks appeared first on AeroTime…",
     "source": "AeroTime",
@@ -5763,17 +5771,41 @@
     "url": "https://www.aerotime.aero/articles/cessna-citation-cj1-crash-bedford-pennsylvania",
     "day": "2026-10-09",
     "img": "https://www.aerotime.aero/images/2026/10/Recently-Saved-1-of-1-5.jpeg"
-   },
-   {
-    "headline": "Saudia pilot killed, aircraft damaged in Riyadh airport attack",
-    "summary": "A Saudia pilot has been killed and one of the airline’s aircraft damaged during an attack on King… The post Saudia pilot killed, aircraft damaged in Riyadh airport attack appeared first on AeroTime .",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/saudia-aircraft-damaged-riyadh-airport-attack",
-    "day": "2026-10-09",
-    "img": "https://www.aerotime.aero/images/2026/10/Saudia-aircraft-at-Riyadh-King-Khalid-Airport-1200x675.jpg"
    }
   ],
   "defense": [
+   {
+    "headline": "5 Reasons The United States Air Force Continues To Operate The F-15 Strike Eagle",
+    "summary": "Find out some characteristics that make the Strike Eagle a core combat aircraft.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/5-reasons-usaf-operate-f-15-strike-eagle/",
+    "day": "2026-12-30",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/03/united-states-air-force.jpg"
+   },
+   {
+    "headline": "The A-10 Warthog's 30mm Cannon Fires 3,900 Rounds Per Minute",
+    "summary": "Why the Air Force built an entire plane around one massive autocannon.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/a-10-warthot-30mm-cannon-fires-3900-rounds-minute/",
+    "day": "2026-12-30",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798152680483.png"
+   },
+   {
+    "headline": "Two F-16s Collide on Ground at Arizona Training Base",
+    "summary": "Two F-16 Fighting Falcons from the Arizona Air National Guard were involved in a ground collision in Tucson on Dec. 29. Photos posted on social media show firefighters putting out a blaze and significant damage to both…",
+    "source": "Air & Space Forces Mag",
+    "url": "https://www.airandspaceforces.com/two-f-16-involved-in-fiery-ground-collision-arizona-training-base/",
+    "day": "2026-12-29",
+    "img": "https://www.airandspaceforces.com/app/uploads/2024/05/8335324-900x600.jpg"
+   },
+   {
+    "headline": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
+    "summary": "Fury drones have only previously been seen airborne with AIM-120 air-to-air missiles, and the new store could point to evolving mission sets. The post Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon…",
+    "source": "The War Zone",
+    "url": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
+    "day": "2026-12-29",
+    "img": "https://www.twz.com/wp-content/uploads/2026/12/fury-drone-flying-with-mystery-store.jpg?quality=85"
+   },
    {
     "headline": "Why Does The US Air Force Still Fly The F-15?",
     "summary": "The Eagle remains vital in modern warfare, and the new F-15EX will keep it flying for decades.",
@@ -6701,38 +6733,6 @@
     "url": "https://breakingdefense.com/2026/12/from-colombias-cocaine-dulling-gasoline-experiment-to-itar-free-weapons-2026-in-review/",
     "day": "2026-12-18",
     "img": null
-   },
-   {
-    "headline": "Australia extradites ex-US Marine pilot accused of training Chinese pilots",
-    "summary": "Former US Marine Corps pilot Daniel Edmund Duggan was extradited from Australia to the United States on December… The post Australia extradites ex-US Marine pilot accused of training Chinese pilots appeared first on…",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/ex-marine-pilot-duggan-extradited-australia-chinese-pilots",
-    "day": "2026-12-18",
-    "img": "https://www.aerotime.aero/images/2026/12/A-Chinese-Navy-Shenyang-J-15-fighter-approaches-the-aircraft-carrier-Liaoning-in-May-2022-1-1200x675.jpg"
-   },
-   {
-    "headline": "Denmark to buy more SAMP/T systems, eyes domestic missile production",
-    "summary": "Denmark will acquire additional SAMP/T long-range air defense systems and missiles while exploring the possibility of producing French… The post Denmark to buy more SAMP/T systems, eyes domestic missile production…",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/denmark-samp-t-air-defense-missile-production-france",
-    "day": "2026-12-18",
-    "img": "https://www.aerotime.aero/images/2025/12/Eurosam-SAMPT-NG-air-defense-system.jpg"
-   },
-   {
-    "headline": "Moldova orders first short-range air defense systems from Saab",
-    "summary": "Moldova has placed its first-ever order for short-range air defense systems with Sweden’s Saab, under an EU-funded procurement managed… The post Moldova orders first short-range air defense systems from Saab appeared…",
-    "source": "AeroTime",
-    "url": "https://www.aerotime.aero/articles/moldova-orders-first-short-range-air-defense-systems-from-saab",
-    "day": "2026-12-18",
-    "img": "https://www.aerotime.aero/images/2026/12/Saab-RBS-70-NG-short-range-air-defense-system-firing-a-missile-1200x675.jpg"
-   },
-   {
-    "headline": "Air Force One's Special Engines: The Technology Keeping The President Safe At 40,000 Feet",
-    "summary": "From CF6 reliability to GEnx innovation.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/af1-special-engines-technology-keeping-president-safe-40000-feet/",
-    "day": "2026-12-18",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/40000-feet.jpg"
    }
   ],
   "others": []
