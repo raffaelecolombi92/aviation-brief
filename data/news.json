@@ -1,7 +1,31 @@
 {
- "generated": "2026-12-31T19:24+00:00",
+ "generated": "2027-01-01T01:46+00:00",
  "sections": {
   "network": [
+   {
+    "headline": "Senior Captains Earn $500,000 Because Airlines Spent The 2000s Scaring Pilots Away",
+    "summary": "Delta, American, and United captains can reach $500,000, but the 2023 contracts did more than the 2000s concessions to lift pay to that level.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/senior-captains-earn-500000-airlines-spent-2000s-scaring-pilots-away/",
+    "day": "2026-12-31",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-pilot-salary.png"
+   },
+   {
+    "headline": "Delta Air Lines Facing 2nd Lawsuit Over Alleged AI Surveillance Pricing",
+    "summary": "A Florida couple claims Delta used passengers' flight searches and competitors' pricing information to determine how much to charge.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/delta-air-lines-facing-2nd-lawsuit-over-alleged-ai-surveillance-pricing/",
+    "day": "2026-12-31",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta_air_lines_a220-171-_n133du-_msn_50052-0270ee0dd5bddaad6ce298f7f300f6cc.jpg"
+   },
+   {
+    "headline": "The 2 Airlines Carrying Over 70% Of Mexico's Domestic Passengers & Why Aeroméxico Isn't One Of Them",
+    "summary": "The emergence of low-cost carriers has seen Aeroméxico squeezed domestically, with it struggling to take advantage of Mexicana de Aviación's collapse.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/the-2-airlines-carrying-over-70-of-mexicos-domestic-passengers-why-aeromexico-isnt-one-of-them/",
+    "day": "2026-12-31",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/volaris_a320-271n_-xa-vrw-_at_cjs-94b45f2d80b921671bc1f3df530f790b.jpg"
+   },
    {
     "headline": "Trump gives supersonic flight major boost after signing breakthrough law",
     "summary": "The prospect of commercial supersonic flights over land in the US has received a major boost with President… The post Trump gives supersonic flight major boost after signing breakthrough law appeared first on AeroTime .",
@@ -937,33 +961,41 @@
     "url": "https://simpleflying.com/why-british-airways-boeing-787-pilots-offset-track-2-miles-over-atlantic/",
     "day": "2026-12-27",
     "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/07/british-airways-boeing-787.jpg"
-   },
-   {
-    "headline": "Air Canada's 1st Boeing 787-10 Flight Is Only 8 Weeks Away: See All 5 Routes",
-    "summary": "The carrier will be one of just four worldwide operating all three Dreamliner variants.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/air-canadas-1st-boeing-787-10-flight-only-8-weeks-away/",
-    "day": "2026-12-27",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/gemini_generated_image_ddcbb31bd4804f0d.png"
-   },
-   {
-    "headline": "Trinity Airways Schedules Seoul – Cairo Flights in 1Q27",
-    "summary": "Published at 1600PCT / 2300GMT 27DEC26 Korean carrier Trinity Airways in the first quarter of 2027 plans to operate flights to Egypt, as the carrier lists Seoul Incheon – Cairo nonstop flight. From Seoul, Airbus…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261227-tw1q27cai",
-    "day": "2026-12-27",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
-   },
-   {
-    "headline": "Lufthansa March 2027 A350-1000 Operations – 27DEC26",
-    "summary": "Published at 1500PCT / 2200GMT 27DEC26 Lufthansa in the last few days extended Airbus A350-1000 operations into March 2027. As of 27DEC26, planned A350-1000 operations for the period of 01MAR27 – 27MAR27 are as follows.…",
-    "source": "AeroRoutes",
-    "url": "https://www.aeroroutes.com/eng/261227-lhmar27351",
-    "day": "2026-12-27",
-    "img": "http://static1.squarespace.com/static/62e5c2f24ed7087d92a4f749/t/64ffb5a3f184e60ffafd9fe7/1694479779881/AeroRoutes+Icon+V2.png?format=1500w"
    }
   ],
   "airports": [
+   {
+    "headline": "Cross-Country American Airlines Flight Forced to Divert to Fresno Due To 49 MPH Gusts At SFO",
+    "summary": "A wind-shear warning sent the A321neo climbing from 1,000 feet as heavy rain and restricted visibility battered SFO.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/cross-country-american-airlines-flight-forced-divert-fresno-49-mph-gusts-sfo/",
+    "day": "2027-01-01",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2706055989-enhanced_cropped.jpg"
+   },
+   {
+    "headline": "1 Minute Left In 2026: The Final 49 US Flights Of The Year",
+    "summary": "They're the final services of the year. Find them all here!",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/1-minute-left-in-2026-the-final-49-us-flights-of-the-year/",
+    "day": "2026-12-31",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american-airlines-a321-custom-thumbnail-97ea5afc45603e43414e502fe6e85783.jpg"
+   },
+   {
+    "headline": "United Airlines Boeing 737 Pilots Flag New Braking Concern On FedEx-Overrun Miami Runway",
+    "summary": "A pilot told Miami's tower that Runway 8L didn't feel grooved, weeks after a FedEx MD-11 overran the same strip of pavement in the rain.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/united-airlines-boeing-737-pilots-flag-braking-concern-fedex-overrun-miami-runway/",
+    "day": "2026-12-31",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2589352019_cropped-5096a935cbbf98e722d91603ec8e99c7.jpg"
+   },
+   {
+    "headline": "Air Canada Launches This New 13-Hour Nonstop Boeing 787 Route In Only 4 Months",
+    "summary": "Air Canada is expanding its Chinese network by a third while taking on China Southern in its own backyard.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/air-canada-launches-this-new-13-hour-nonstop-boeing-787-route-in-only-4-months/",
+    "day": "2026-12-31",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/air_canada_787_fuselage_centered_1920x1080-a84141ad3a9b07ad7d23e2aa4e13a157.jpg"
+   },
    {
     "headline": "11 US Nonstop Flights Taking Off In 2027 & Landing In 2026 (United, Cathay Pacific & More)",
     "summary": "Five flights will take passengers nearly 24 hours back in time, despite spending just 35 minutes in transit.",
@@ -1891,41 +1923,17 @@
     "url": "https://moodiedavittreport.com/grupo-retail-services-expands-sao-paulo-congonhas-airport-presence-with-key-fb-contract-gains/?utm_source=rss&utm_medium=rss&utm_campaign=grupo-retail-services-expands-sao-paulo-congonhas-airport-presence-with-key-fb-contract-gains",
     "day": "2026-12-22",
     "img": null
-   },
-   {
-    "headline": "Flights Forced To Make Unexpected Fuel Stops As Powerful Headwinds Disrupt Holiday Travel",
-    "summary": "Powerful Pacific headwinds are forcing unexpected refueling stops, while some eastbound flights are nearly five hours shorter.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/flights-unexpected-fuel-stops-headwinds-disrupt-holiday-travel/",
-    "day": "2026-12-21",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american_787_pacific_jet_stream_1920x1080.jpg"
-   },
-   {
-    "headline": "Allegiant Air Adds 30 Routes In Early 2027 That Missed Last Winter: Full List",
-    "summary": "Compared to the first three months of 2026, none of these routes operated. Now they will...",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/allegiant-air-adds-30-routes-in-early-2027-that-missed-last-winter/",
-    "day": "2026-12-21",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/shutterstock_2472143647-1-_cropped.jpg"
-   },
-   {
-    "headline": "The 5 Busiest US New York-California Coast Routes In 2026",
-    "summary": "With LaGuardia generally not flying past Denver, JFK and EWR dominate the thick routes to LAX, SAN, and SFO on the California coast.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/5-busiest-us-new-york-california-coast-routes-2026/",
-    "day": "2026-12-21",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2763598099-1.jpg"
-   },
-   {
-    "headline": "As Fast As 7.5 Hours: Air Canada Launches Shortest-Ever Nonstop Asia Flights [Map]",
-    "summary": "Three weekly Boeing 787-9 flights operate through March 2027, adding Sapporo to Air Canada’s Japan network.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/as-fast-as-75-hours-air-canada-launches-shortest-ever-nonstop-asia-flights-map/",
-    "day": "2026-12-21",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/air-canada-boeing-787-9-2.jpg"
    }
   ],
   "fleet": [
+   {
+    "headline": "Why The Airbus A220's Economy Seats Are Naturally Larger Than Other Aircraft In The Market",
+    "summary": "Fewer seats per row offers an advantage.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/why-airbus-a220-economy-seats-naturally-larger-other-aircraft-market/",
+    "day": "2027-01-01",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a220_main_cabin_-43799968340-f91eb8156f82bd8900e3693c6e76acce.jpg"
+   },
    {
     "headline": "The Boeing 787's Windows Are 30% Larger, But Here's Why Passengers Don't Always Prefer Them",
     "summary": "The 787's windows are the biggest of any jetliner, but slow dimming, weak darkness, and crew locks leave many passengers unhappy with the view.",
@@ -2877,14 +2885,6 @@
     "url": "https://simpleflying.com/how-much-airbus-a220-costs-compared-embraer-e195-e2/",
     "day": "2026-12-17",
     "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797357843811.png"
-   },
-   {
-    "headline": "How Many 717s Did Boeing Build Before Ending Production In 2006?",
-    "summary": "Boeing built 156 717s before ending production in 2006. Discover the jet's MD-95 origins, final deliveries and remaining operators.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/how-many-717s-boeing-build-ending-production-2006/",
-    "day": "2026-12-17",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797358614898.png"
    }
   ],
   "finance": [
@@ -5775,6 +5775,30 @@
   ],
   "defense": [
    {
+    "headline": "Is It True That The F-35 Program Will Cost Over $2 Trillion Across Its Lifetime?",
+    "summary": "The F-35's $2 trillion price tag has fallen. But the Pentagon's latest figures reveal a more complicated story about the fighter's true cost.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/true-f-35-program-cost-over-2-trillion-across-lifetime/",
+    "day": "2027-01-01",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798513254054-834a6e98560fadcd5bd3ac7fda3d8f66.png"
+   },
+   {
+    "headline": "The 7 Oldest United States Air Force Bases & Their Strategic Roles",
+    "summary": "Discover the rich history and vital roles of the USAF's oldest active bases.",
+    "source": "Simple Flying",
+    "url": "https://simpleflying.com/the-7-oldest-united-states-air-force-bases-their-strategic-roles/",
+    "day": "2026-12-31",
+    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/11/strategyairforce.jpg"
+   },
+   {
+    "headline": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba (Updated)",
+    "summary": "Aerial refueling tankers are heading back to the Middle East while air operations continue over Cuba. The post Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba (Updated)…",
+    "source": "The War Zone",
+    "url": "https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
+    "day": "2026-12-31",
+    "img": "https://www.twz.com/wp-content/uploads/2026/12/U.S.-Eyeing-Two-Fronts.jpg?quality=85"
+   },
+   {
     "headline": "Here's How Many C-130 Hercules Lockheed Corporation Built For 70 Countries",
     "summary": "How the mighty Herk became the world leader in tactical airlift.",
     "source": "Simple Flying",
@@ -6709,30 +6733,6 @@
     "url": "https://theaviationist.com/2026/12/20/france-orders-scalp-mk-ii-cruise-missile/",
     "day": "2026-12-20",
     "img": "https://theaviationist.com/wp-content/uploads/2026/04/France-Rafale-Rocket-Pod-1.jpg"
-   },
-   {
-    "headline": "AV-8B Harrier II+ Linked to Jessica Lynch Rescue Finds New Home at Kentucky Aviation Museum",
-    "summary": "Three retired Harriers have found new homes as museum and outdoor displays, following the Marine Corps’ June 2026 retirement of the iconic jump jet. Three more U.S. Marine Corps (USMC) AV-8B Harrier II airframes which…",
-    "source": "The Aviationist",
-    "url": "https://theaviationist.com/2026/12/20/av-8b-harrier-ii-kentucky-aviation-museum/",
-    "day": "2026-12-20",
-    "img": "https://theaviationist.com/wp-content/uploads/2026/12/Marine-Harrier-Retired-Iraq-1.jpg"
-   },
-   {
-    "headline": "Air Force One's MetLife Arrival Pass Got The Headlines, But The Return Pass Came 8 Minutes After Newark Takeoff",
-    "summary": "How Air Force One flyovers work, and how the US president travels.",
-    "source": "Simple Flying",
-    "url": "https://simpleflying.com/air-force-one-metlife-arrival-pass-headlines-return-pass-came-8-minutes-after-newark-takeoff/",
-    "day": "2026-12-20",
-    "img": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797264770267.jpg"
-   },
-   {
-    "headline": "Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)",
-    "summary": "Much is unknown about what appears to be a mysterious new tactical jet, but there are some clear possibilities as to its intended use case. The post Is This Our First Glimpse Of A New Single-Engine Chinese Fighter?…",
-    "source": "The War Zone",
-    "url": "https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter",
-    "day": "2026-12-20",
-    "img": "https://www.twz.com/wp-content/uploads/2026/12/new-chinese-single-engine-fighter.jpg?quality=85"
    }
   ],
   "others": []
